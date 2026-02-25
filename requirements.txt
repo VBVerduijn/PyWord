@@ -1,4 +1,4 @@
 # PyWord dependencies
 # CLI mode:  no external packages needed (Python 3.10+ stdlib only)
 # Web mode:  requires gradio
-gradio>=5.0
+gradio>=6.0

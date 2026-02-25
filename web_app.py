@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import gradio as gr
 from utils.fuzzy import match_word, match_sentence, strip_article, check_word as _check_word_answer
-from utils.data_loader import list_titles, load_items, scan_lists, _ALL_LABEL
+from utils.data_loader import list_titles, load_items, _ALL_LABEL
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Shared state helpers
@@ -552,7 +552,7 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                     word_dir = gr.Radio(
                         ["Duits \u2192 Nederlands", "Nederlands \u2192 Duits", "Willekeurig"],
                         value="Duits \u2192 Nederlands", label="Richting")
-                    word_n = gr.Slider(5, 100, step=5, value=10,
+                    word_n = gr.Slider(5, 500, step=5, value=10,
                                       label="Aantal woorden")
                 with gr.Row():
                     word_cat = gr.Dropdown(
@@ -572,6 +572,7 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                     word_submit_btn = gr.Button("Controleer \u2192", variant="primary")
                     word_next_btn   = gr.Button("Volgende \u2192", variant="secondary",
                                            visible=False)
+                    word_stop_btn   = gr.Button("\u23f9 Stop", variant="stop")
 
             with gr.Column(visible=False) as word_results_col:
                 word_results = gr.Markdown()
@@ -603,6 +604,8 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                                inputs=[word_answer, word_state], outputs=WORD_O)
             word_next_btn.click(word_next_smart,
                             inputs=[word_answer, word_state], outputs=WORD_O)
+            word_stop_btn.click(word_restart,
+                               inputs=[word_state], outputs=WORD_O)
             word_restart_btn.click(word_restart,
                                inputs=[word_state], outputs=WORD_O)
 
@@ -620,7 +623,7 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                     sent_dir  = gr.Radio(
                         ["Duits \u2192 Nederlands", "Nederlands \u2192 Duits", "Willekeurig"],
                         value="Duits \u2192 Nederlands", label="Richting")
-                    sent_n    = gr.Slider(5, 100, step=5, value=10,
+                    sent_n    = gr.Slider(5, 500, step=5, value=10,
                                          label="Aantal zinnen")
                 sent_exam     = gr.Checkbox(label="\U0001f4cb Examenmode", value=False)
                 sent_start_btn = gr.Button("\u25b6 Start", variant="primary", size="lg")
@@ -636,6 +639,7 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                     sent_submit_btn = gr.Button("Controleer \u2192", variant="primary")
                     sent_next_btn   = gr.Button("Volgende \u2192", variant="secondary",
                                            visible=False)
+                    sent_stop_btn   = gr.Button("\u23f9 Stop", variant="stop")
 
             with gr.Column(visible=False) as sent_results_col:
                 sent_results = gr.Markdown()
@@ -655,6 +659,8 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                                inputs=[sent_answer, sent_state], outputs=SENT_O)
             sent_next_btn.click(sentence_next_smart,
                             inputs=[sent_answer, sent_state], outputs=SENT_O)
+            sent_stop_btn.click(sentence_restart,
+                               inputs=[sent_state], outputs=SENT_O)
             sent_restart_btn.click(sentence_restart,
                                inputs=[sent_state], outputs=SENT_O)
 
@@ -669,7 +675,7 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                     value=fill_titles[0] if fill_titles else None,
                     label="\U0001f4c2 Oefeningenlijst")
                 with gr.Row():
-                    fill_n     = gr.Slider(5, 100, step=5, value=10,
+                    fill_n     = gr.Slider(5, 500, step=5, value=10,
                                           label="Aantal oefeningen")
                     fill_hints = gr.Checkbox(label="\U0001f4a1 Hints tonen", value=True)
                 fill_exam      = gr.Checkbox(label="\U0001f4cb Examenmode", value=False)
@@ -686,6 +692,7 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                     fill_submit_btn = gr.Button("Controleer \u2192", variant="primary")
                     fill_next_btn   = gr.Button("Volgende \u2192", variant="secondary",
                                            visible=False)
+                    fill_stop_btn   = gr.Button("\u23f9 Stop", variant="stop")
 
             with gr.Column(visible=False) as fill_results_col:
                 fill_results = gr.Markdown()
@@ -705,6 +712,8 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                                inputs=[fill_answer, fill_state], outputs=FILL_O)
             fill_next_btn.click(fill_next_smart,
                             inputs=[fill_answer, fill_state], outputs=FILL_O)
+            fill_stop_btn.click(fill_restart,
+                               inputs=[fill_state], outputs=FILL_O)
             fill_restart_btn.click(fill_restart,
                                inputs=[fill_state], outputs=FILL_O)
 
