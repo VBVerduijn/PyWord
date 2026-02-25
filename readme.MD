@@ -1,6 +1,6 @@
 # PyWord – Duits / Nederlands oefenprogramma
 
-Een oefenprogramma om Duits te oefenen op A2-niveau, met drie oefentypen.
+Een oefenprogramma om Duits te oefenen van A2- naar B1-niveau, met drie oefentypen en een uitgebreid thematisch curriculum (14 lijsten, 1 016 oefeningen).
 Beschikbaar als **CLI** (terminal) én als **web-app** (Gradio).
 
 ## Snel starten
@@ -16,10 +16,10 @@ python3 main.py --web
 python3 main.py --web --share
 ```
 
-**Vereisten:** Python 3.10+ · [Gradio](https://gradio.app/) (alleen voor `--web`)
+**Vereisten:** Python 3.10+ · [Gradio ≥ 6.0](https://gradio.app/) (alleen voor `--web`)
 
 ```bash
-pip install gradio
+pip install "gradio>=6.0"
 ```
 
 ## Oefentypen
@@ -33,13 +33,19 @@ pip install gradio
 ## Modi
 
 - **Normaal** — Directe feedback na elke vraag. Foute antwoorden komen opnieuw in de wachtrij totdat ze correct zijn.
-- **Examen** — Geen feedback tijdens de toets. Na afloop een volledig overzicht met scores en details.
+- **Examen** — Geen feedback tijdens de toets. Na afloop een volledig overzicht met scores en details. Vroegtijdig stoppen toont de tot dan toe behaalde resultaten.
+
+## Web-interface
+
+- **⏹ Stop-knop** tijdens elke oefening om vroegtijdig te stoppen (in examenmode worden de resultaten getoond)
+- Tot **500 vragen** per sessie instelbaar via de slider
+- Per tab: datasetkeuze, richting, examenmode, hints (invuloefening)
 
 ## Instellingen (CLI: menu `s` · Web: per tab)
 
 - Richting woordvertaling: DE→NL, NL→DE, of willekeurig
 - Richting zinvertaling: DE→NL, NL→DE, of willekeurig
-- Aantal vragen per sessie
+- Aantal vragen per sessie (max 500)
 - Hints aan/uit (invuloefening)
 - Examenmode aan/uit
 - **Datasetkeuze** — kies per oefentype een specifieke lijst of "📚 Alles"
@@ -50,16 +56,24 @@ Oefenmateriaal staat in JSON-bestanden met titel, verdeeld over submappen:
 
 ```
 data/
-├── words/            ← woordenlijsten
-│   └── a2_basis.json
-├── sentences/        ← zinnenlijsten
-│   └── a2_basis.json
-└── fill_in_blank/    ← invuloefeningen
-    └── a2_basis.json
+├── words/            ← 14 woordenlijsten (555 items)
+├── sentences/        ← 14 zinnenlijsten  (236 items)
+└── fill_in_blank/    ← 14 invuloefeningen (225 items)
 ```
 
 Voeg extra bestanden toe in dezelfde map — ze worden automatisch ontdekt.
 Wanneer er meerdere bestanden in een map staan, verschijnt de optie "📚 Alles" om alles samen te oefenen.
+
+### Curriculum
+
+Het curriculum loopt in vier fasen van A2 naar B1:
+
+| Fase | Periode | Thema's |
+|------|---------|---------|
+| 1 | Basis | Dagelijks leven, Freiburg & stadsoriëntatie, Gezondheid |
+| 2 | A2→B1 | Wonen, Reizen in B-W, Communicatie |
+| 3 | B1 | Uni-leven, Arbeit & sollicitatie, Chemie & laboratorium, Behörden |
+| 4 | B1+ | Meinungen, Nachrichten, Kultur Baden-Württemberg |
 
 ### Bestandsformaat
 
@@ -79,7 +93,7 @@ Elk JSON-bestand heeft een `title` en een `items`-array:
 
 ### Zinnenformaat (`data/sentences/*.json`)
 ```json
-{ "german": "Ich wohne in Berlin.", "dutch": "Ik woon in Berlijn.", "notes": "wohnen = wonen", "category": "wonen" }
+{ "german": "Ich wohne in Berlin.", "dutch": "Ik woon in Berlijn.", "notes": "wohnen = wonen" }
 ```
 
 ### Invulformaat (`data/fill_in_blank/*.json`)
@@ -93,14 +107,11 @@ Elk JSON-bestand heeft een `title` en een `items`-array:
 PyWord/
 ├── main.py                  ← CLI-startpunt + --web flag
 ├── web_app.py               ← Gradio web-interface
-├── test_smoke.py            ← geautomatiseerde smoketests (106 checks)
+├── test_smoke.py            ← geautomatiseerde smoketests (223 checks)
 ├── data/
-│   ├── words/
-│   │   └── a2_basis.json    ← woordenlijst (85 items)
-│   ├── sentences/
-│   │   └── a2_basis.json    ← zinnenlijst (32 items)
-│   └── fill_in_blank/
-│       └── a2_basis.json    ← invuloefeningen (30 items)
+│   ├── words/               ← 14 woordenlijsten (555 items)
+│   ├── sentences/           ← 14 zinnenlijsten  (236 items)
+│   └── fill_in_blank/       ← 14 invuloefeningen (225 items)
 ├── tests/
 │   ├── word_test.py
 │   ├── sentence_test.py

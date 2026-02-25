@@ -261,6 +261,15 @@ def word_next_smart(answer: str, state: dict) -> tuple:
     return word_next(state)
 
 
+def word_stop(state: dict) -> tuple:
+    """Stop button: in exam mode show results so far, otherwise reset."""
+    if state.get("exam_mode") and state.get("exam_results"):
+        state["phase"] = "done"
+        state["total"] = state["done"] + len(state.get("queue", []))
+        return _out(state)
+    return _out(_empty_state())
+
+
 def word_restart(state: dict) -> tuple:
     return _out(_empty_state())
 
@@ -383,6 +392,15 @@ def sentence_next_smart(answer: str, state: dict) -> tuple:
     return sentence_next(state)
 
 
+def sentence_stop(state: dict) -> tuple:
+    """Stop button: in exam mode show results so far, otherwise reset."""
+    if state.get("exam_mode") and state.get("exam_results"):
+        state["phase"] = "done"
+        state["total"] = state["done"] + len(state.get("queue", []))
+        return _out(state)
+    return _out(_empty_state())
+
+
 def sentence_restart(state: dict) -> tuple:
     return _out(_empty_state())
 
@@ -500,8 +518,18 @@ def fill_next_smart(answer: str, state: dict) -> tuple:
     return fill_next(state)
 
 
+def fill_stop(state: dict) -> tuple:
+    """Stop button: in exam mode show results so far, otherwise reset."""
+    if state.get("exam_mode") and state.get("exam_results"):
+        state["phase"] = "done"
+        state["total"] = state["done"] + len(state.get("queue", []))
+        return _out(state)
+    return _out(_empty_state())
+
+
 def fill_restart(state: dict) -> tuple:
     return _out(_empty_state())
+
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -604,7 +632,7 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                                inputs=[word_answer, word_state], outputs=WORD_O)
             word_next_btn.click(word_next_smart,
                             inputs=[word_answer, word_state], outputs=WORD_O)
-            word_stop_btn.click(word_restart,
+            word_stop_btn.click(word_stop,
                                inputs=[word_state], outputs=WORD_O)
             word_restart_btn.click(word_restart,
                                inputs=[word_state], outputs=WORD_O)
@@ -659,7 +687,7 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                                inputs=[sent_answer, sent_state], outputs=SENT_O)
             sent_next_btn.click(sentence_next_smart,
                             inputs=[sent_answer, sent_state], outputs=SENT_O)
-            sent_stop_btn.click(sentence_restart,
+            sent_stop_btn.click(sentence_stop,
                                inputs=[sent_state], outputs=SENT_O)
             sent_restart_btn.click(sentence_restart,
                                inputs=[sent_state], outputs=SENT_O)
@@ -712,7 +740,7 @@ Kies een tab en start een sessie. Elke fout keert terug in de wachtrij totdat je
                                inputs=[fill_answer, fill_state], outputs=FILL_O)
             fill_next_btn.click(fill_next_smart,
                             inputs=[fill_answer, fill_state], outputs=FILL_O)
-            fill_stop_btn.click(fill_restart,
+            fill_stop_btn.click(fill_stop,
                                inputs=[fill_state], outputs=FILL_O)
             fill_restart_btn.click(fill_restart,
                                inputs=[fill_state], outputs=FILL_O)
