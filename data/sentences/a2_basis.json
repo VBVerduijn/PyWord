@@ -1,0 +1,197 @@
+{
+  "title": "A2 – Basisspreekzinnen",
+  "items": [
+    {
+      "german": "Ich wohne in einer kleinen Wohnung in der Stadt.",
+      "dutch": "Ik woon in een klein appartement in de stad.",
+      "notes": "wohnen = wonen",
+      "category": "wonen"
+    },
+    {
+      "german": "Meine Wohnung hat zwei Zimmer und eine Küche.",
+      "dutch": "Mijn appartement heeft twee kamers en een keuken.",
+      "notes": "Zimmer = kamer",
+      "category": "wonen"
+    },
+    {
+      "german": "Das Haus ist groß und sehr schön.",
+      "dutch": "Het huis is groot en heel mooi.",
+      "notes": "sehr = heel/erg",
+      "category": "wonen"
+    },
+    {
+      "german": "Ich fahre jeden Tag mit dem Zug zur Arbeit.",
+      "dutch": "Ik ga elke dag met de trein naar mijn werk.",
+      "notes": "jeden Tag = elke dag",
+      "category": "reizen"
+    },
+    {
+      "german": "Der Bahnhof ist nicht weit von hier.",
+      "dutch": "Het station is niet ver van hier.",
+      "notes": "weit = ver",
+      "category": "reizen"
+    },
+    {
+      "german": "Wie komme ich zum Supermarkt?",
+      "dutch": "Hoe kom ik bij de supermarkt?",
+      "notes": "Wie komme ich... = Hoe kom ik...",
+      "category": "reizen"
+    },
+    {
+      "german": "Ich kaufe oft im Supermarkt ein.",
+      "dutch": "Ik doe vaak boodschappen in de supermarkt.",
+      "notes": "einkaufen = boodschappen doen",
+      "category": "winkelen"
+    },
+    {
+      "german": "Das ist zu teuer für mich.",
+      "dutch": "Dat is te duur voor mij.",
+      "notes": "zu = te",
+      "category": "winkelen"
+    },
+    {
+      "german": "Haben Sie das auch in Größe Mittel?",
+      "dutch": "Heeft u dat ook in maat medium?",
+      "notes": "formal address",
+      "category": "winkelen"
+    },
+    {
+      "german": "Ich arbeite fünf Tage in der Woche.",
+      "dutch": "Ik werk vijf dagen per week.",
+      "notes": "in der Woche = per week",
+      "category": "werk"
+    },
+    {
+      "german": "Mein Büro ist im dritten Stock.",
+      "dutch": "Mijn kantoor is op de derde verdieping.",
+      "notes": "Stock = verdieping",
+      "category": "werk"
+    },
+    {
+      "german": "Ich spreche ein bisschen Deutsch.",
+      "dutch": "Ik spreek een beetje Duits.",
+      "notes": "ein bisschen = een beetje",
+      "category": "taal"
+    },
+    {
+      "german": "Verstehst du mich?",
+      "dutch": "Begrijp je me?",
+      "notes": "verstehen = begrijpen",
+      "category": "taal"
+    },
+    {
+      "german": "Kannst du das bitte wiederholen?",
+      "dutch": "Kun je dat alsjeblieft herhalen?",
+      "notes": "bitte = alsjeblieft",
+      "category": "taal"
+    },
+    {
+      "german": "Meine Familie wohnt in Deutschland.",
+      "dutch": "Mijn familie woont in Duitsland.",
+      "notes": "Deutschland = Duitsland",
+      "category": "familie"
+    },
+    {
+      "german": "Ich habe einen Bruder und zwei Schwestern.",
+      "dutch": "Ik heb een broer en twee zussen.",
+      "notes": "Schwestern = zussen",
+      "category": "familie"
+    },
+    {
+      "german": "Meine Tochter ist sieben Jahre alt.",
+      "dutch": "Mijn dochter is zeven jaar oud.",
+      "notes": "Jahre alt = jaar oud",
+      "category": "familie"
+    },
+    {
+      "german": "Heute Abend esse ich mit meiner Familie.",
+      "dutch": "Vanavond eet ik met mijn familie.",
+      "notes": "Heute Abend = vanavond",
+      "category": "eten"
+    },
+    {
+      "german": "Ich trinke jeden Morgen Kaffee.",
+      "dutch": "Ik drink elke ochtend koffie.",
+      "notes": "jeden Morgen = elke ochtend",
+      "category": "eten"
+    },
+    {
+      "german": "Das Restaurant ist um die Ecke.",
+      "dutch": "Het restaurant is om de hoek.",
+      "notes": "um die Ecke = om de hoek",
+      "category": "eten"
+    },
+    {
+      "german": "Ich mag kein Fleisch, ich esse lieber Gemüse.",
+      "dutch": "Ik hou niet van vlees, ik eet liever groente.",
+      "notes": "lieber = liever",
+      "category": "eten"
+    },
+    {
+      "german": "Das Wetter ist heute sehr schön.",
+      "dutch": "Het weer is vandaag heel mooi.",
+      "notes": "Wetter = weer",
+      "category": "weer"
+    },
+    {
+      "german": "Im Winter ist es oft kalt und windig.",
+      "dutch": "In de winter is het vaak koud en winderig.",
+      "notes": "im Winter = in de winter",
+      "category": "weer"
+    },
+    {
+      "german": "Was machst du am Wochenende?",
+      "dutch": "Wat doe je in het weekend?",
+      "notes": "am Wochenende = in het weekend",
+      "category": "vrije tijd"
+    },
+    {
+      "german": "Ich spiele gern Fußball.",
+      "dutch": "Ik speel graag voetbal.",
+      "notes": "gern = graag",
+      "category": "vrije tijd"
+    },
+    {
+      "german": "Ich lese jeden Abend ein Buch.",
+      "dutch": "Ik lees elke avond een boek.",
+      "notes": "jeden Abend = elke avond",
+      "category": "vrije tijd"
+    },
+    {
+      "german": "Hast du heute Zeit für mich?",
+      "dutch": "Heb je vandaag tijd voor mij?",
+      "notes": "Zeit = tijd",
+      "category": "afspraken"
+    },
+    {
+      "german": "Der Arzt sagt, ich muss mehr schlafen.",
+      "dutch": "De dokter zegt dat ik meer moet slapen.",
+      "notes": "Arzt = dokter, muss = moet",
+      "category": "gezondheid"
+    },
+    {
+      "german": "Ich bin seit drei Tagen krank.",
+      "dutch": "Ik ben al drie dagen ziek.",
+      "notes": "seit = al / al ... lang",
+      "category": "gezondheid"
+    },
+    {
+      "german": "Kannst du mir helfen, bitte?",
+      "dutch": "Kun je me helpen, alsjeblieft?",
+      "notes": "helfen = helpen",
+      "category": "hulp"
+    },
+    {
+      "german": "Ich suche das Rathaus.",
+      "dutch": "Ik zoek het stadhuis.",
+      "notes": "Rathaus = stadhuis",
+      "category": "navigatie"
+    },
+    {
+      "german": "Gehen Sie geradeaus und dann links.",
+      "dutch": "Ga rechtdoor en dan linksaf.",
+      "notes": "formal imperative",
+      "category": "navigatie"
+    }
+  ]
+}

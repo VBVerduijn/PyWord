@@ -1,0 +1,7 @@
+{
+  "word_direction": "de_to_nl",
+  "sentence_direction": "de_to_nl",
+  "questions": 10,
+  "fill_show_hints": true,
+  "exam_mode": false
+}

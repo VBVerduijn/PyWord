@@ -1,0 +1,215 @@
+{
+  "title": "A2 – Basisgrammatica",
+  "items": [
+    {
+      "sentence": "Ich ___ in Berlin.",
+      "answer": "wohne",
+      "hint": "wonen (1e persoon enkelvoud – ich)",
+      "dutch_translation": "Ik woon in Berlijn.",
+      "category": "werkwoorden"
+    },
+    {
+      "sentence": "Er ___ jeden Tag Kaffee.",
+      "answer": "trinkt",
+      "hint": "drinken (3e persoon enkelvoud – er/sie/es)",
+      "dutch_translation": "Hij drinkt elke dag koffie.",
+      "category": "werkwoorden"
+    },
+    {
+      "sentence": "Wir ___ zusammen zur Schule.",
+      "answer": "gehen",
+      "hint": "gaan (1e persoon meervoud – wir)",
+      "dutch_translation": "Wij gaan samen naar school.",
+      "category": "werkwoorden"
+    },
+    {
+      "sentence": "Sie ___ Lehrerin von Beruf.",
+      "answer": "ist",
+      "hint": "zijn (3e persoon enkelvoud – sie)",
+      "dutch_translation": "Zij is lerares van beroep.",
+      "category": "werkwoorden"
+    },
+    {
+      "sentence": "Ich ___ zwei Kinder.",
+      "answer": "habe",
+      "hint": "hebben (1e persoon enkelvoud – ich)",
+      "dutch_translation": "Ik heb twee kinderen.",
+      "category": "werkwoorden"
+    },
+    {
+      "sentence": "Kannst du mir ___?",
+      "answer": "helfen",
+      "hint": "helpen (infinitief, na modaal werkwoord)",
+      "dutch_translation": "Kun jij mij helpen?",
+      "category": "modale werkwoorden"
+    },
+    {
+      "sentence": "Ich ___ heute nicht arbeiten.",
+      "answer": "muss",
+      "hint": "moeten (1e persoon enkelvoud – ich)",
+      "dutch_translation": "Ik moet vandaag niet werken.",
+      "category": "modale werkwoorden"
+    },
+    {
+      "sentence": "Sie ___ sehr gut Deutsch sprechen.",
+      "answer": "kann",
+      "hint": "kunnen (3e persoon enkelvoud – sie)",
+      "dutch_translation": "Zij kan heel goed Duits spreken.",
+      "category": "modale werkwoorden"
+    },
+    {
+      "sentence": "Darf ich das Fenster ___?",
+      "answer": "öffnen",
+      "hint": "openen (infinitief, na modaal werkwoord)",
+      "dutch_translation": "Mag ik het raam openen?",
+      "category": "modale werkwoorden"
+    },
+    {
+      "sentence": "Wir ___ morgen ins Kino gehen.",
+      "answer": "wollen",
+      "hint": "willen (1e persoon meervoud – wir)",
+      "dutch_translation": "Wij willen morgen naar de bioscoop gaan.",
+      "category": "modale werkwoorden"
+    },
+    {
+      "sentence": "Das Kind spielt ___ im Garten.",
+      "answer": "gern",
+      "hint": "graag",
+      "dutch_translation": "Het kind speelt graag in de tuin.",
+      "category": "bijwoorden"
+    },
+    {
+      "sentence": "___ ist das Wetter sehr schön.",
+      "answer": "Heute",
+      "hint": "vandaag",
+      "dutch_translation": "Vandaag is het weer heel mooi.",
+      "category": "bijwoorden"
+    },
+    {
+      "sentence": "Ich fahre ___ mit dem Fahrrad zur Arbeit.",
+      "answer": "manchmal",
+      "hint": "soms",
+      "dutch_translation": "Ik ga soms met de fiets naar mijn werk.",
+      "category": "bijwoorden"
+    },
+    {
+      "sentence": "Das Essen schmeckt sehr ___.",
+      "answer": "gut",
+      "hint": "goed",
+      "dutch_translation": "Het eten smaakt heel goed.",
+      "category": "bijvoeglijk naamwoorden"
+    },
+    {
+      "sentence": "Das ist ein ___ Haus.",
+      "answer": "großes",
+      "hint": "groot (onzijdig zelfstandig naamwoord, onbepaald lidwoord → -es uitgang)",
+      "dutch_translation": "Dat is een groot huis.",
+      "category": "bijvoeglijk naamwoorden"
+    },
+    {
+      "sentence": "Ich habe ___ Hunger.",
+      "answer": "großen",
+      "hint": "grote (Hunger is mannelijk, accusatief na onbepaald lidwoord → -en)",
+      "dutch_translation": "Ik heb grote honger.",
+      "category": "bijvoeglijk naamwoorden"
+    },
+    {
+      "sentence": "Der Zug fährt ___ Minute ab.",
+      "answer": "in zehn",
+      "hint": "over tien (minuten)",
+      "dutch_translation": "De trein vertrekt over tien minuten.",
+      "category": "tijd"
+    },
+    {
+      "sentence": "Es ist ___ Uhr.",
+      "answer": "drei",
+      "hint": "drie (het is drie uur)",
+      "dutch_translation": "Het is drie uur.",
+      "category": "tijd"
+    },
+    {
+      "sentence": "Ich stehe ___ um sieben Uhr auf.",
+      "answer": "morgens",
+      "hint": "'s ochtends",
+      "dutch_translation": "'s Ochtends sta ik om zeven uur op.",
+      "category": "tijd"
+    },
+    {
+      "sentence": "Ich wohne ___ drei Jahren in Deutschland.",
+      "answer": "seit",
+      "hint": "al ... lang / since → seit + Dativ",
+      "dutch_translation": "Ik woon al drie jaar in Duitsland.",
+      "category": "voorzetsels"
+    },
+    {
+      "sentence": "Das Buch liegt ___ dem Tisch.",
+      "answer": "auf",
+      "hint": "op (ligging, Dativ)",
+      "dutch_translation": "Het boek ligt op de tafel.",
+      "category": "voorzetsels"
+    },
+    {
+      "sentence": "Ich gehe ___ dem Supermarkt.",
+      "answer": "in",
+      "hint": "naar de / in de (beweging naar binnen, Akkusatief)",
+      "dutch_translation": "Ik ga naar de supermarkt.",
+      "category": "voorzetsels"
+    },
+    {
+      "sentence": "Das Geschäft ist ___ der Ecke.",
+      "answer": "um",
+      "hint": "om (de hoek)",
+      "dutch_translation": "De winkel is om de hoek.",
+      "category": "voorzetsels"
+    },
+    {
+      "sentence": "Er kommt ___ Österreich.",
+      "answer": "aus",
+      "hint": "uit (herkomst)",
+      "dutch_translation": "Hij komt uit Oostenrijk.",
+      "category": "voorzetsels"
+    },
+    {
+      "sentence": "Ich fahre ___ Zug nach München.",
+      "answer": "mit dem",
+      "hint": "met de (vervoermiddel, Dativ)",
+      "dutch_translation": "Ik ga met de trein naar München.",
+      "category": "voorzetsels"
+    },
+    {
+      "sentence": "Das ist ___ Buch.",
+      "answer": "mein",
+      "hint": "mijn (boek is onzijdig, maar nominatief → geen uitgang op mein)",
+      "dutch_translation": "Dat is mijn boek.",
+      "category": "bezittelijk voornaamwoord"
+    },
+    {
+      "sentence": "Hast du ___ Schlüssel gesehen?",
+      "answer": "meinen",
+      "hint": "mijn (sleutel is mannelijk, accusatief → -en uitgang)",
+      "dutch_translation": "Heb jij mijn sleutel gezien?",
+      "category": "bezittelijk voornaamwoord"
+    },
+    {
+      "sentence": "Gestern ___ ich sehr müde.",
+      "answer": "war",
+      "hint": "was (verleden tijd van sein)",
+      "dutch_translation": "Gisteren was ik heel moe.",
+      "category": "verleden tijd"
+    },
+    {
+      "sentence": "Wir ___ gestern ins Kino gegangen.",
+      "answer": "sind",
+      "hint": "zijn (Perfekt met zijn bij bewegingswerkwoorden)",
+      "dutch_translation": "Wij zijn gisteren naar de bioscoop gegaan.",
+      "category": "verleden tijd"
+    },
+    {
+      "sentence": "Ich ___ das Buch schon gelesen.",
+      "answer": "habe",
+      "hint": "heb (Perfekt met hebben)",
+      "dutch_translation": "Ik heb het boek al gelezen.",
+      "category": "verleden tijd"
+    }
+  ]
+}

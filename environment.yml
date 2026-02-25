@@ -1,0 +1,13 @@
+name: pyword
+channels:
+  - defaults
+
+dependencies:
+  - python>=3.10
+  - pip
+  - pip:
+      - gradio>=5.0
+
+# Prefer .tar.bz2 over .conda packages
+env_config:
+  default_pkg_format: tar_bz2
