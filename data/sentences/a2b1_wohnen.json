@@ -1,0 +1,101 @@
+{
+  "title": "A2→B1 – Wonen, huren & verhuizen",
+  "items": [
+    {
+      "german": "Ich suche eine Wohnung in der Nähe der Universität.",
+      "dutch": "Ik zoek een woning in de buurt van de universiteit.",
+      "notes": "in der Nähe + Genitiv",
+      "category": "wohnungssuche"
+    },
+    {
+      "german": "Die Wohnung hat 35 Quadratmeter und kostet 550 Euro warm.",
+      "dutch": "De woning heeft 35 vierkante meter en kost 550 euro inclusief.",
+      "notes": "warm = inclusief bijkomende kosten",
+      "category": "wohnungssuche"
+    },
+    {
+      "german": "Ist die Wohnung möbliert oder unmöbliert?",
+      "dutch": "Is de woning gemeubileerd of ongemeubileerd?",
+      "notes": "möbliert = gemeubileerd",
+      "category": "wohnungssuche"
+    },
+    {
+      "german": "Ich möchte gern die Wohnung besichtigen.",
+      "dutch": "Ik zou de woning graag willen bezichtigen.",
+      "notes": "besichtigen = bezichtigen",
+      "category": "wohnungssuche"
+    },
+    {
+      "german": "Wie hoch ist die Kaution?",
+      "dutch": "Hoe hoog is de borgsom?",
+      "notes": "die Kaution = de borgsom",
+      "category": "wohnungssuche"
+    },
+    {
+      "german": "Ich wohne in einer WG mit zwei Mitbewohnern.",
+      "dutch": "Ik woon in een gedeelde woning met twee huisgenoten.",
+      "notes": "WG = Wohngemeinschaft, Mitbewohner = huisgenoot",
+      "category": "wg"
+    },
+    {
+      "german": "In der WG teilen wir uns die Küche und das Bad.",
+      "dutch": "In de WG delen we de keuken en de badkamer.",
+      "notes": "sich teilen = delen",
+      "category": "wg"
+    },
+    {
+      "german": "Der Mietvertrag läuft über zwei Jahre.",
+      "dutch": "Het huurcontract loopt over twee jaar.",
+      "notes": "laufen über = lopen over (duur)",
+      "category": "vertrag"
+    },
+    {
+      "german": "Die Nebenkosten sind in der Miete enthalten.",
+      "dutch": "De servicekosten zitten in de huur.",
+      "notes": "enthalten = inbegrepen",
+      "category": "vertrag"
+    },
+    {
+      "german": "Die Kündigungsfrist beträgt drei Monate.",
+      "dutch": "De opzegtermijn bedraagt drie maanden.",
+      "notes": "betragen = bedragen",
+      "category": "vertrag"
+    },
+    {
+      "german": "Ich ziehe nächsten Monat nach Freiburg um.",
+      "dutch": "Ik verhuis volgende maand naar Freiburg.",
+      "notes": "umziehen = verhuizen (scheidbaar)",
+      "category": "umzug"
+    },
+    {
+      "german": "Kannst du mir beim Umzug helfen?",
+      "dutch": "Kun je me helpen met verhuizen?",
+      "notes": "beim Umzug = bij de verhuizing",
+      "category": "umzug"
+    },
+    {
+      "german": "Nach dem Einzug muss ich mich beim Bürgeramt anmelden.",
+      "dutch": "Na het intrekken moet ik me bij het gemeentehuis aanmelden.",
+      "notes": "Einzug = intrekken, Bürgeramt = gemeentehuis",
+      "category": "umzug"
+    },
+    {
+      "german": "Ich brauche eine Meldebescheinigung für die Universität.",
+      "dutch": "Ik heb een bewijs van inschrijving nodig voor de universiteit.",
+      "notes": "Meldebescheinigung = bewijs van inschrijving",
+      "category": "umzug"
+    },
+    {
+      "german": "Wir müssen noch den Strom und das Internet anmelden.",
+      "dutch": "We moeten nog de elektriciteit en het internet aanmelden.",
+      "notes": "anmelden = aanmelden (nutsbedrijven)",
+      "category": "versorgung"
+    },
+    {
+      "german": "Die Heizung in meiner Wohnung funktioniert nicht richtig.",
+      "dutch": "De verwarming in mijn woning werkt niet goed.",
+      "notes": "funktionieren = werken/functioneren",
+      "category": "versorgung"
+    }
+  ]
+}

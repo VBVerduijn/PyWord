@@ -1,0 +1,110 @@
+{
+  "title": "A2→B1 – Reizen & vervoer in Baden-Württemberg",
+  "items": [
+    {
+      "sentence": "Der ICE nach Berlin fährt von ___ 3 ab.",
+      "answer": "Gleis",
+      "hint": "het spoor / het perron (onzijdig)",
+      "dutch_translation": "De ICE naar Berlijn vertrekt van spoor 3.",
+      "category": "züge"
+    },
+    {
+      "sentence": "Ich muss in Offenburg ___, um nach Freiburg zu kommen.",
+      "answer": "umsteigen",
+      "hint": "overstappen (infinitief)",
+      "dutch_translation": "Ik moet in Offenburg overstappen om naar Freiburg te komen.",
+      "category": "züge"
+    },
+    {
+      "sentence": "Haben Sie eine ___ mit dem Deutschlandticket?",
+      "answer": "Ermäßigung",
+      "hint": "de korting (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Heeft u korting met het Deutschlandticket?",
+      "category": "züge"
+    },
+    {
+      "sentence": "Der Regionalexpress hat zehn Minuten ___.",
+      "answer": "Verspätung",
+      "hint": "de vertraging (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "De sneltrein heeft tien minuten vertraging.",
+      "category": "züge"
+    },
+    {
+      "sentence": "Bitte zeigen Sie Ihren ___ und Ihre Bordkarte.",
+      "answer": "Reisepass",
+      "hint": "het paspoort (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Laat alstublieft uw paspoort en instapkaart zien.",
+      "category": "flughafen"
+    },
+    {
+      "sentence": "Mein ___ ist leider nicht angekommen.",
+      "answer": "Gepäck",
+      "hint": "de bagage (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Mijn bagage is helaas niet aangekomen.",
+      "category": "flughafen"
+    },
+    {
+      "sentence": "Auf der Autobahn ist ___ wegen eines Unfalls.",
+      "answer": "Stau",
+      "hint": "de file (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Op de snelweg is er een file vanwege een ongeluk.",
+      "category": "auto"
+    },
+    {
+      "sentence": "Wo ist die nächste ___? Ich muss tanken.",
+      "answer": "Tankstelle",
+      "hint": "het tankstation (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Waar is het dichtstbijzijnde tankstation? Ik moet tanken.",
+      "category": "auto"
+    },
+    {
+      "sentence": "Am Wochenende möchte ich zum Titisee ___.",
+      "answer": "wandern",
+      "hint": "wandelen / hiken (infinitief)",
+      "dutch_translation": "In het weekend wil ik naar de Titisee wandelen.",
+      "category": "schwarzwald"
+    },
+    {
+      "sentence": "Man kann mit der ___ auf den Schauinsland fahren.",
+      "answer": "Seilbahn",
+      "hint": "de kabelbaan (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Je kunt met de kabelbaan naar de Schauinsland gaan.",
+      "category": "schwarzwald"
+    },
+    {
+      "sentence": "Ich möchte ein Einzelzimmer für zwei Nächte ___.",
+      "answer": "buchen",
+      "hint": "boeken / reserveren (infinitief)",
+      "dutch_translation": "Ik wil een eenpersoonskamer voor twee nachten boeken.",
+      "category": "unterkunft"
+    },
+    {
+      "sentence": "Kann ich die Reservierung noch ___?",
+      "answer": "stornieren",
+      "hint": "annuleren (infinitief)",
+      "dutch_translation": "Kan ik de reservering nog annuleren?",
+      "category": "unterkunft"
+    },
+    {
+      "sentence": "Wir folgen der ___ wegen der Baustelle.",
+      "answer": "Umleitung",
+      "hint": "de omleiding (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "We volgen de omleiding vanwege de bouwplaats.",
+      "category": "auto"
+    },
+    {
+      "sentence": "Hast du deinen ___ dabei? Du darfst ohne ihn nicht fahren.",
+      "answer": "Führerschein",
+      "hint": "het rijbewijs (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Heb je je rijbewijs bij je? Je mag zonder dit niet rijden.",
+      "category": "auto"
+    },
+    {
+      "sentence": "Der ___ auf dem Schauinsland bietet einen tollen Blick über Freiburg.",
+      "answer": "Aussichtspunkt",
+      "hint": "het uitzichtpunt (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Het uitzichtpunt op de Schauinsland biedt een geweldig uitzicht over Freiburg.",
+      "category": "schwarzwald"
+    }
+  ]
+}

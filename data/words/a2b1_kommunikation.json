@@ -1,0 +1,41 @@
+{
+  "title": "A2→B1 – Communicatie, e-mail & telefoon",
+  "items": [
+    {"german": "die Nachricht", "dutch": "het bericht", "category": "kommunikation"},
+    {"german": "die E-Mail", "dutch": "de e-mail", "category": "kommunikation"},
+    {"german": "der Anhang", "dutch": "de bijlage", "category": "kommunikation"},
+    {"german": "der Betreff", "dutch": "het onderwerp (e-mail)", "category": "kommunikation"},
+    {"german": "weiterleiten", "dutch": "doorsturen", "category": "kommunikation"},
+    {"german": "antworten", "dutch": "antwoorden / beantwoorden", "category": "kommunikation"},
+    {"german": "senden / abschicken", "dutch": "verzenden / versturen", "category": "kommunikation"},
+    {"german": "empfangen", "dutch": "ontvangen", "category": "kommunikation"},
+    {"german": "die Unterschrift", "dutch": "de handtekening", "category": "kommunikation"},
+
+    {"german": "anrufen", "dutch": "opbellen", "category": "telefon"},
+    {"german": "der Anruf", "dutch": "het telefoontje", "category": "telefon"},
+    {"german": "zurückrufen", "dutch": "terugbellen", "category": "telefon"},
+    {"german": "auflegen", "dutch": "ophangen", "category": "telefon"},
+    {"german": "die Mailbox", "dutch": "de voicemail", "category": "telefon"},
+    {"german": "der Handyvertrag", "dutch": "het telefoonabonnement", "category": "telefon"},
+    {"german": "die Prepaid-Karte", "dutch": "de prepaidkaart", "category": "telefon"},
+    {"german": "die Vorwahl", "dutch": "het netnummer", "category": "telefon"},
+
+    {"german": "Sehr geehrte Damen und Herren", "dutch": "Geachte dames en heren", "category": "formell"},
+    {"german": "Mit freundlichen Grüßen", "dutch": "Met vriendelijke groeten", "category": "formell"},
+    {"german": "sich bedanken", "dutch": "bedanken", "category": "formell"},
+    {"german": "sich entschuldigen", "dutch": "zich verontschuldigen", "category": "formell"},
+    {"german": "bestätigen", "dutch": "bevestigen", "category": "formell"},
+    {"german": "die Bitte", "dutch": "het verzoek", "category": "formell"},
+    {"german": "die Anfrage", "dutch": "de aanvraag / het verzoek", "category": "formell"},
+    {"german": "die Absage", "dutch": "de afzegging", "category": "formell"},
+    {"german": "die Zusage", "dutch": "de toezegging", "category": "formell"},
+
+    {"german": "höflich", "dutch": "beleefd", "category": "register"},
+    {"german": "unhöflich", "dutch": "onbeleefd", "category": "register"},
+    {"german": "duzen", "dutch": "tutoyeren / je/jij zeggen", "category": "register"},
+    {"german": "siezen", "dutch": "u zeggen / vousvoyeren", "category": "register"},
+    {"german": "die Begrüßung", "dutch": "de begroeting", "category": "register"},
+    {"german": "die Verabschiedung", "dutch": "het afscheid", "category": "register"},
+    {"german": "sich vorstellen", "dutch": "zich voorstellen", "category": "register"}
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "title": "B1 – Bureaucratie, Anmeldung & verzekering",
+  "items": [
+    {
+      "sentence": "Ich muss mich ___ von zwei Wochen nach dem Umzug anmelden.",
+      "answer": "innerhalb",
+      "hint": "binnen (+ Genitiv / von + Dativ)",
+      "dutch_translation": "Ik moet me binnen twee weken na de verhuizing inschrijven.",
+      "category": "anmeldung"
+    },
+    {
+      "sentence": "Bitte ___ Sie dieses Formular aus.",
+      "answer": "füllen",
+      "hint": "invullen (ausfüllen, scheidbaar, formeel: füllen ... aus)",
+      "dutch_translation": "Vul alstublieft dit formulier in.",
+      "category": "anmeldung"
+    },
+    {
+      "sentence": "Ich brauche eine ___ Kopie meiner Geburtsurkunde.",
+      "answer": "beglaubigte",
+      "hint": "gewaarmerkte (Partizip II als bijvoeglijk naamwoord)",
+      "dutch_translation": "Ik heb een gewaarmerkte kopie van mijn geboorteakte nodig.",
+      "category": "dokumente"
+    },
+    {
+      "sentence": "Meine ___ muss verlängert werden.",
+      "answer": "Aufenthaltserlaubnis",
+      "hint": "de verblijfsvergunning (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Mijn verblijfsvergunning moet verlengd worden.",
+      "category": "dokumente"
+    },
+    {
+      "sentence": "Ich habe einen Termin bei der ___.",
+      "answer": "Ausländerbehörde",
+      "hint": "de vreemdelingendienst (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik heb een afspraak bij de vreemdelingendienst.",
+      "category": "dokumente"
+    },
+    {
+      "sentence": "Sie brauchen eine ___, wenn Sie in Deutschland arbeiten.",
+      "answer": "Steuer-ID",
+      "hint": "het belastingnummer (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "U heeft een belastingnummer nodig als u in Duitsland werkt.",
+      "category": "dokumente"
+    },
+    {
+      "sentence": "Als Doktorand bin ich ___ krankenversichert.",
+      "answer": "gesetzlich",
+      "hint": "wettelijk (bijwoord)",
+      "dutch_translation": "Als promovend ben ik wettelijk zorgverzekerd.",
+      "category": "versicherung"
+    },
+    {
+      "sentence": "Brauche ich auch eine ___?",
+      "answer": "Haftpflichtversicherung",
+      "hint": "de aansprakelijkheidsverzekering (vrouwelijk)",
+      "dutch_translation": "Heb ik ook een aansprakelijkheidsverzekering nodig?",
+      "category": "versicherung"
+    },
+    {
+      "sentence": "Wie hoch ist der monatliche ___?",
+      "answer": "Beitrag",
+      "hint": "de premie / de bijdrage (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Hoe hoog is de maandelijkse premie?",
+      "category": "versicherung"
+    },
+    {
+      "sentence": "Ich möchte ein ___ eröffnen.",
+      "answer": "Girokonto",
+      "hint": "de betaalrekening (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Ik wil een betaalrekening openen.",
+      "category": "finanzen"
+    },
+    {
+      "sentence": "Ich möchte einen ___ für die Miete einrichten.",
+      "answer": "Dauerauftrag",
+      "hint": "de automatische overboeking (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik wil een automatische overboeking voor de huur instellen.",
+      "category": "finanzen"
+    },
+    {
+      "sentence": "Am Ende des Jahres muss ich eine ___ machen.",
+      "answer": "Steuererklärung",
+      "hint": "de belastingaangifte (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Aan het einde van het jaar moet ik belastingaangifte doen.",
+      "category": "finanzen"
+    },
+    {
+      "sentence": "Wo kann ich den ___ für meine Aufenthaltserlaubnis stellen?",
+      "answer": "Antrag",
+      "hint": "de aanvraag (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Waar kan ik de aanvraag voor mijn verblijfsvergunning indienen?",
+      "category": "anmeldung"
+    },
+    {
+      "sentence": "Kann ich hier auch mit der ___ bezahlen?",
+      "answer": "EC-Karte",
+      "hint": "de pinpas (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Kan ik hier ook met de pinpas betalen?",
+      "category": "finanzen"
+    },
+    {
+      "sentence": "Bitte ___ Sie das Formular unten rechts.",
+      "answer": "unterschreiben",
+      "hint": "ondertekenen (infinitief, formeel verzoek)",
+      "dutch_translation": "Onderteken alstublieft het formulier rechtsonder.",
+      "category": "anmeldung"
+    }
+  ]
+}

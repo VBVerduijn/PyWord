@@ -1,0 +1,110 @@
+{
+  "title": "B1 – Chemie & laboratorium",
+  "items": [
+    {
+      "sentence": "Bitte ziehen Sie den ___ und die Schutzbrille an.",
+      "answer": "Laborkittel",
+      "hint": "de labjas (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Trek alstublieft de labjas en de veiligheidsbril aan.",
+      "category": "sicherheit"
+    },
+    {
+      "sentence": "Sie ___ im Labor nicht essen oder trinken.",
+      "answer": "dürfen",
+      "hint": "mogen (Modalverb, 3e persoon meervoud / formeel)",
+      "dutch_translation": "U mag in het lab niet eten of drinken.",
+      "category": "sicherheit"
+    },
+    {
+      "sentence": "Bitte arbeiten Sie mit dieser Chemikalie nur unter dem ___.",
+      "answer": "Abzug",
+      "hint": "de zuurkast (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Werk alstublieft met deze chemische stof alleen in de zuurkast.",
+      "category": "sicherheit"
+    },
+    {
+      "sentence": "Ich muss die ___ mit einer Pipette dosieren.",
+      "answer": "Lösung",
+      "hint": "de oplossing (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik moet de oplossing met een pipet doseren.",
+      "category": "laborarbeit"
+    },
+    {
+      "sentence": "Die Reaktion findet in einem ___ statt.",
+      "answer": "Erlenmeyerkolben",
+      "hint": "de Erlenmeyer (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "De reactie vindt plaats in een Erlenmeyer.",
+      "category": "laborarbeit"
+    },
+    {
+      "sentence": "Ich rühre die Lösung mit dem ___ um.",
+      "answer": "Magnetrührer",
+      "hint": "de magneetroerder (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik roer de oplossing om met de magneetroerder.",
+      "category": "laborarbeit"
+    },
+    {
+      "sentence": "Das ___ muss vor der Reaktion getrocknet werden.",
+      "answer": "Lösungsmittel",
+      "hint": "het oplosmiddel (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Het oplosmiddel moet voor de reactie gedroogd worden.",
+      "category": "laborarbeit"
+    },
+    {
+      "sentence": "Bei der supramolekularen Chemie geht es um nicht-kovalente ___.",
+      "answer": "Wechselwirkungen",
+      "hint": "wisselwerkingen / interacties (meervoud)",
+      "dutch_translation": "Bij de supramoleculaire chemie gaat het om niet-covalente wisselwerkingen.",
+      "category": "fachsprache"
+    },
+    {
+      "sentence": "Die ___ spielen eine wichtige Rolle bei der Selbstorganisation.",
+      "answer": "Wasserstoffbrückenbindungen",
+      "hint": "waterstofbruggen (meervoud)",
+      "dutch_translation": "De waterstofbruggen spelen een belangrijke rol bij de zelforganisatie.",
+      "category": "fachsprache"
+    },
+    {
+      "sentence": "Wir haben einen neuen ___-Komplex synthetisiert.",
+      "answer": "Wirt-Gast",
+      "hint": "gastheer-gast (samengesteld woord)",
+      "dutch_translation": "We hebben een nieuw gastheer-gast-complex gesynthetiseerd.",
+      "category": "fachsprache"
+    },
+    {
+      "sentence": "Diese Substanz ist ___, bitte Handschuhe tragen!",
+      "answer": "ätzend",
+      "hint": "bijtend / corrosief",
+      "dutch_translation": "Deze stof is bijtend, draag alstublieft handschoenen!",
+      "category": "sicherheit"
+    },
+    {
+      "sentence": "Ich muss die Ergebnisse in meinem ___ notieren.",
+      "answer": "Laborjournal",
+      "hint": "het laboratoriumdagboek (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Ik moet de resultaten in mijn laboratoriumdagboek noteren.",
+      "category": "laborarbeit"
+    },
+    {
+      "sentence": "Wir ___ die Ergebnisse mit dem Massenspektrometer.",
+      "answer": "analysieren",
+      "hint": "analyseren (1e persoon meervoud)",
+      "dutch_translation": "We analyseren de resultaten met de massaspectrometer.",
+      "category": "laborarbeit"
+    },
+    {
+      "sentence": "Bitte wiegen Sie die Probe auf der ___.",
+      "answer": "Waage",
+      "hint": "de weegschaal / de balans (vrouwelijk)",
+      "dutch_translation": "Weeg het monster alstublieft op de weegschaal.",
+      "category": "laborarbeit"
+    },
+    {
+      "sentence": "Wo befindet sich der ___ in diesem Gebäude?",
+      "answer": "Notausgang",
+      "hint": "de nooduitgang (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Waar bevindt zich de nooduitgang in dit gebouw?",
+      "category": "sicherheit"
+    }
+  ]
+}

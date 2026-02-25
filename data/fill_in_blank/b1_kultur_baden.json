@@ -1,0 +1,110 @@
+{
+  "title": "B1 – Cultuur, tradities & Baden",
+  "items": [
+    {
+      "sentence": "In Freiburg gibt es jedes Jahr einen schönen ___.",
+      "answer": "Weihnachtsmarkt",
+      "hint": "de kerstmarkt (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "In Freiburg is er elk jaar een mooie kerstmarkt.",
+      "category": "feste"
+    },
+    {
+      "sentence": "Die ___ in Baden ist eine wichtige Tradition.",
+      "answer": "Fastnacht",
+      "hint": "de Fastnacht / carnaval (Badense naam, vrouwelijk)",
+      "dutch_translation": "De Fastnacht (carnaval) in Baden is een belangrijke traditie.",
+      "category": "feste"
+    },
+    {
+      "sentence": "Am ___ wird hervorragender Wein angebaut.",
+      "answer": "Kaiserstuhl",
+      "hint": "de Kaiserstuhl (wijngebied bij Freiburg)",
+      "dutch_translation": "Bij de Kaiserstuhl wordt uitstekende wijn verbouwd.",
+      "category": "region"
+    },
+    {
+      "sentence": "Möchtest du eine ___ Kirschtorte probieren?",
+      "answer": "Schwarzwälder",
+      "hint": "Zwarte Woud (bijvoeglijk naamwoord, onverbogen na eine)",
+      "dutch_translation": "Wil je een Zwarte Woud-kersenvlaai proberen?",
+      "category": "region"
+    },
+    {
+      "sentence": "___ sind eine typische Spezialität aus Süddeutschland.",
+      "answer": "Spätzle",
+      "hint": "Spätzle (Zwabische pasta, meervoud)",
+      "dutch_translation": "Spätzle zijn een typische specialiteit uit Zuid-Duitsland.",
+      "category": "region"
+    },
+    {
+      "sentence": "Ich bin ___ in einem Wanderverein geworden.",
+      "answer": "Mitglied",
+      "hint": "lid (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Ik ben lid geworden van een wandelvereniging.",
+      "category": "freizeit"
+    },
+    {
+      "sentence": "In Deutschland sind ___ sehr wichtig für das soziale Leben.",
+      "answer": "Vereine",
+      "hint": "verenigingen (meervoud van der Verein)",
+      "dutch_translation": "In Duitsland zijn verenigingen heel belangrijk voor het sociale leven.",
+      "category": "freizeit"
+    },
+    {
+      "sentence": "Heute Abend gehen wir zum ___ in die Kneipe.",
+      "answer": "Stammtisch",
+      "hint": "de stamtafel (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Vanavond gaan we naar de stamtafel in de kroeg.",
+      "category": "freizeit"
+    },
+    {
+      "sentence": "Im Sommer gehe ich gern ins ___ am Schwarzwald.",
+      "answer": "Freibad",
+      "hint": "het openluchtzwembad (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "In de zomer ga ik graag naar het openluchtzwembad bij het Zwarte Woud.",
+      "category": "freizeit"
+    },
+    {
+      "sentence": "Es gibt eine interessante ___ im Augustinermuseum.",
+      "answer": "Ausstellung",
+      "hint": "de tentoonstelling (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Er is een interessante tentoonstelling in het Augustinermuseum.",
+      "category": "kunst"
+    },
+    {
+      "sentence": "Wollen wir am Samstag ins ___ gehen?",
+      "answer": "Theater",
+      "hint": "het theater (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Willen we zaterdag naar het theater gaan?",
+      "category": "kunst"
+    },
+    {
+      "sentence": "Die Atmosphäre in Freiburg ist sehr ___ und entspannt.",
+      "answer": "gemütlich",
+      "hint": "gezellig",
+      "dutch_translation": "De sfeer in Freiburg is heel gezellig en ontspannen.",
+      "category": "kultur"
+    },
+    {
+      "sentence": "Die ___ gehört in Baden einfach zum Frühstück dazu.",
+      "answer": "Brezel",
+      "hint": "de pretzel / de krakeling (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "De pretzel hoort er in Baden gewoon bij het ontbijt bij.",
+      "category": "region"
+    },
+    {
+      "sentence": "Im Herbst findet ein großes ___ auf dem Kaiserstuhl statt.",
+      "answer": "Weinfest",
+      "hint": "het wijnfest (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "In de herfst vindt op de Kaiserstuhl een groot wijnfest plaats.",
+      "category": "feste"
+    },
+    {
+      "sentence": "Freiburg hat ein tolles Kulturprogramm mit vielen ___ und Ausstellungen.",
+      "answer": "Konzerten",
+      "hint": "concerten (meervoud Dativ na mit)",
+      "dutch_translation": "Freiburg heeft een geweldig cultureel programma met veel concerten en tentoonstellingen.",
+      "category": "kunst"
+    }
+  ]
+}

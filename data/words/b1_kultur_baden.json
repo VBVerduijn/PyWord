@@ -1,0 +1,46 @@
+{
+  "title": "B1 – Cultuur, tradities & Baden",
+  "items": [
+    {"german": "die Kultur", "dutch": "de cultuur", "category": "kultur"},
+    {"german": "die Tradition", "dutch": "de traditie", "category": "kultur"},
+    {"german": "der Brauch", "dutch": "het gebruik / de gewoonte", "category": "kultur"},
+    {"german": "das Fest", "dutch": "het feest", "category": "kultur"},
+    {"german": "der Feiertag", "dutch": "de feestdag", "category": "kultur"},
+    {"german": "Weihnachten", "dutch": "Kerstmis", "category": "kultur"},
+    {"german": "Ostern", "dutch": "Pasen", "category": "kultur"},
+    {"german": "der Karneval / Fasching / Fastnacht", "dutch": "carnaval", "category": "kultur"},
+    {"german": "das Volksfest", "dutch": "het volksfeest", "category": "kultur"},
+    {"german": "der Weihnachtsmarkt", "dutch": "de kerstmarkt", "category": "kultur"},
+
+    {"german": "der Verein", "dutch": "de vereniging / de club", "category": "freizeit"},
+    {"german": "das Mitglied", "dutch": "het lid", "category": "freizeit"},
+    {"german": "der Stammtisch", "dutch": "de stamtafel (vaste groep in café)", "category": "freizeit"},
+    {"german": "die Kneipe", "dutch": "de kroeg / het café", "category": "freizeit"},
+    {"german": "das Weinfest", "dutch": "het wijnfest", "category": "freizeit"},
+    {"german": "die Weinprobe", "dutch": "de wijnproeverij", "category": "freizeit"},
+    {"german": "die Wanderung", "dutch": "de wandeling / de wandeltocht", "category": "freizeit"},
+    {"german": "das Freibad", "dutch": "het openluchtzwembad", "category": "freizeit"},
+    {"german": "das Hallenbad", "dutch": "het binnenzwembad", "category": "freizeit"},
+
+    {"german": "der Schwarzwald", "dutch": "het Zwarte Woud", "category": "region"},
+    {"german": "der Kaiserstuhl", "dutch": "de Kaiserstuhl (wijngebied bij Freiburg)", "category": "region"},
+    {"german": "die Schwarzwälder Kirschtorte", "dutch": "de Zwarte Woud-kersenvlaai", "category": "region"},
+    {"german": "die Breisgauer Küche", "dutch": "de Breisgause keuken", "category": "region"},
+    {"german": "die Spätzle", "dutch": "de Spätzle (Zwabische pasta)", "category": "region"},
+    {"german": "der Flammkuchen", "dutch": "de Flammkuchen (Elzasser/Badense pizza)", "category": "region"},
+    {"german": "der Wein", "dutch": "de wijn", "category": "region"},
+    {"german": "die Brezel", "dutch": "de pretzel / de krakeling", "category": "region"},
+    {"german": "das Münstertal", "dutch": "het Münsterthal (dal bij Freiburg)", "category": "region"},
+    {"german": "der Schauinsland", "dutch": "de Schauinsland (berg bij Freiburg)", "category": "region"},
+    {"german": "gemütlich", "dutch": "gezellig", "category": "region"},
+    {"german": "die Gemütlichkeit", "dutch": "de gezelligheid", "category": "region"},
+
+    {"german": "die Kunst", "dutch": "de kunst", "category": "kunst"},
+    {"german": "das Museum", "dutch": "het museum", "category": "kunst"},
+    {"german": "das Theater", "dutch": "het theater", "category": "kunst"},
+    {"german": "die Ausstellung", "dutch": "de tentoonstelling", "category": "kunst"},
+    {"german": "die Aufführung", "dutch": "de voorstelling", "category": "kunst"},
+    {"german": "das Konzert", "dutch": "het concert", "category": "kunst"},
+    {"german": "der Film", "dutch": "de film", "category": "kunst"}
+  ]
+}

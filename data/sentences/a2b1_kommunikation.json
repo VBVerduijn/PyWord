@@ -1,0 +1,95 @@
+{
+  "title": "A2→B1 – Communicatie, e-mail & telefoon",
+  "items": [
+    {
+      "german": "Sehr geehrte Frau Müller, ich schreibe Ihnen wegen meiner Bewerbung.",
+      "dutch": "Geachte mevrouw Müller, ik schrijf u met betrekking tot mijn sollicitatie.",
+      "notes": "wegen + Genitiv = met betrekking tot / vanwege",
+      "category": "formell"
+    },
+    {
+      "german": "Im Anhang finden Sie meinen Lebenslauf.",
+      "dutch": "In de bijlage vindt u mijn cv.",
+      "notes": "im Anhang = in de bijlage",
+      "category": "formell"
+    },
+    {
+      "german": "Könnten Sie mir bitte die Unterlagen per E-Mail schicken?",
+      "dutch": "Zou u mij de documenten per e-mail kunnen sturen?",
+      "notes": "Könnten Sie = zou u kunnen (Konjunktiv II)",
+      "category": "formell"
+    },
+    {
+      "german": "Ich möchte mich für den Deutschkurs anmelden.",
+      "dutch": "Ik zou me graag willen aanmelden voor de Duitse cursus.",
+      "notes": "sich anmelden für = zich aanmelden voor",
+      "category": "formell"
+    },
+    {
+      "german": "Vielen Dank für Ihre schnelle Antwort.",
+      "dutch": "Hartelijk dank voor uw snelle antwoord.",
+      "notes": "Vielen Dank für = hartelijk dank voor",
+      "category": "formell"
+    },
+    {
+      "german": "Mit freundlichen Grüßen, Victor",
+      "dutch": "Met vriendelijke groeten, Victor",
+      "notes": "standaard afsluiting van formele e-mails",
+      "category": "formell"
+    },
+    {
+      "german": "Ich rufe an, um einen Termin zu vereinbaren.",
+      "dutch": "Ik bel om een afspraak te maken.",
+      "notes": "vereinbaren = afspreken / maken",
+      "category": "telefon"
+    },
+    {
+      "german": "Können Sie mich bitte mit Herrn Schmidt verbinden?",
+      "dutch": "Kunt u mij alstublieft doorverbinden met meneer Schmidt?",
+      "notes": "verbinden = doorverbinden",
+      "category": "telefon"
+    },
+    {
+      "german": "Er ist gerade nicht da. Soll er Sie zurückrufen?",
+      "dutch": "Hij is er op dit moment niet. Moet hij u terugbellen?",
+      "notes": "zurückrufen = terugbellen",
+      "category": "telefon"
+    },
+    {
+      "german": "Ich habe eine Nachricht auf der Mailbox hinterlassen.",
+      "dutch": "Ik heb een bericht op de voicemail achtergelaten.",
+      "notes": "hinterlassen = achterlaten",
+      "category": "telefon"
+    },
+    {
+      "german": "Ich brauche einen neuen Handyvertrag.",
+      "dutch": "Ik heb een nieuw telefoonabonnement nodig.",
+      "notes": "der Handyvertrag = het telefoonabonnement",
+      "category": "telefon"
+    },
+    {
+      "german": "Sollen wir uns duzen oder siezen?",
+      "dutch": "Moeten we jij/je of u zeggen?",
+      "notes": "duzen = tutoyeren, siezen = u zeggen",
+      "category": "register"
+    },
+    {
+      "german": "In Deutschland duzt man Kollegen oft nach kurzer Zeit.",
+      "dutch": "In Duitsland tutoyeren mensen hun collega's vaak na korte tijd.",
+      "notes": "nach kurzer Zeit = na korte tijd",
+      "category": "register"
+    },
+    {
+      "german": "Ich möchte mich kurz vorstellen: Ich bin Victor.",
+      "dutch": "Ik wil me kort voorstellen: ik ben Victor.",
+      "notes": "sich vorstellen = zich voorstellen",
+      "category": "register"
+    },
+    {
+      "german": "Ich entschuldige mich für die Verspätung.",
+      "dutch": "Ik verontschuldig me voor de vertraging.",
+      "notes": "sich entschuldigen für = zich verontschuldigen voor",
+      "category": "formell"
+    }
+  ]
+}

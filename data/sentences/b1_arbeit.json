@@ -1,0 +1,101 @@
+{
+  "title": "B1 – Werk, cultuur & collega's",
+  "items": [
+    {
+      "german": "Ich habe mich auf eine Stelle als wissenschaftlicher Mitarbeiter beworben.",
+      "dutch": "Ik heb gesolliciteerd op een functie als wetenschappelijk medewerker.",
+      "notes": "sich bewerben auf = solliciteren op",
+      "category": "bewerbung"
+    },
+    {
+      "german": "Das Vorstellungsgespräch ist nächsten Dienstag um zehn Uhr.",
+      "dutch": "Het sollicitatiegesprek is volgende dinsdag om tien uur.",
+      "notes": "das Vorstellungsgespräch = het sollicitatiegesprek",
+      "category": "bewerbung"
+    },
+    {
+      "german": "Mein Arbeitsvertrag läuft zunächst über zwei Jahre.",
+      "dutch": "Mijn arbeidscontract loopt in eerste instantie over twee jaar.",
+      "notes": "zunächst = in eerste instantie / voorlopig",
+      "category": "vertrag"
+    },
+    {
+      "german": "Die Probezeit dauert sechs Monate.",
+      "dutch": "De proeftijd duurt zes maanden.",
+      "notes": "dauern = duren",
+      "category": "vertrag"
+    },
+    {
+      "german": "Ich arbeite Teilzeit, 20 Stunden pro Woche.",
+      "dutch": "Ik werk deeltijd, 20 uur per week.",
+      "notes": "Teilzeit = deeltijd",
+      "category": "vertrag"
+    },
+    {
+      "german": "Wir haben morgen eine wichtige Besprechung mit der Abteilung.",
+      "dutch": "We hebben morgen een belangrijke vergadering met de afdeling.",
+      "notes": "die Besprechung = de vergadering",
+      "category": "büro"
+    },
+    {
+      "german": "Ich muss den Bericht bis Freitag fertigstellen.",
+      "dutch": "Ik moet het rapport voor vrijdag af hebben.",
+      "notes": "fertigstellen = afronden / voltooien",
+      "category": "büro"
+    },
+    {
+      "german": "Können wir die Präsentation zusammen vorbereiten?",
+      "dutch": "Kunnen we de presentatie samen voorbereiden?",
+      "notes": "vorbereiten = voorbereiden",
+      "category": "büro"
+    },
+    {
+      "german": "Die Frist für den Projektantrag endet nächste Woche.",
+      "dutch": "De deadline voor de projectaanvraag is volgende week.",
+      "notes": "die Frist = de deadline / de termijn",
+      "category": "büro"
+    },
+    {
+      "german": "Ich nehme mir nächsten Monat zwei Wochen Urlaub.",
+      "dutch": "Ik neem volgende maand twee weken vakantie op.",
+      "notes": "sich Urlaub nehmen = vakantie opnemen",
+      "category": "arbeitsleben"
+    },
+    {
+      "german": "Durch die Gleitzeit kann ich meine Arbeitszeit flexibel einteilen.",
+      "dutch": "Door de flexibele werktijd kan ik mijn werktijden flexibel indelen.",
+      "notes": "einteilen = indelen",
+      "category": "arbeitsleben"
+    },
+    {
+      "german": "Ich muss mich heute krankmelden, ich habe Grippe.",
+      "dutch": "Ik moet me vandaag ziek melden, ik heb griep.",
+      "notes": "sich krankmelden = zich ziek melden",
+      "category": "arbeitsleben"
+    },
+    {
+      "german": "Endlich Feierabend! Gehen wir ein Bier trinken?",
+      "dutch": "Eindelijk klaar met werken! Gaan we een biertje drinken?",
+      "notes": "Feierabend = einde werkdag",
+      "category": "arbeitsleben"
+    },
+    {
+      "german": "In unserer Abteilung arbeiten wir gut zusammen.",
+      "dutch": "Op onze afdeling werken we goed samen.",
+      "notes": "zusammenarbeiten = samenwerken",
+      "category": "teamarbeit"
+    },
+    {
+      "german": "Wer ist für dieses Projekt zuständig?",
+      "dutch": "Wie is verantwoordelijk voor dit project?",
+      "notes": "zuständig für = verantwoordelijk voor",
+      "category": "teamarbeit"
+    },
+    {
+      "german": "Können wir das morgen in der Besprechung besprechen?",
+      "dutch": "Kunnen we dat morgen in de vergadering bespreken?",
+      "notes": "besprechen = bespreken",
+      "category": "teamarbeit"
+    }
+  ]
+}

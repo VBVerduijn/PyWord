@@ -1,0 +1,95 @@
+{
+  "title": "A2→B1 – Reizen & vervoer in Baden-Württemberg",
+  "items": [
+    {
+      "german": "Von Freiburg nach Basel fährt man etwa 45 Minuten mit dem Zug.",
+      "dutch": "Van Freiburg naar Basel rijd je ongeveer 45 minuten met de trein.",
+      "notes": "etwa = ongeveer",
+      "category": "züge"
+    },
+    {
+      "german": "Der ICE nach Berlin fährt von Gleis 3 ab.",
+      "dutch": "De ICE naar Berlijn vertrekt van spoor 3.",
+      "notes": "abfahren = vertrekken",
+      "category": "züge"
+    },
+    {
+      "german": "Haben Sie eine Ermäßigung mit dem Deutschlandticket?",
+      "dutch": "Heeft u korting met het Deutschlandticket?",
+      "notes": "die Ermäßigung = de korting",
+      "category": "züge"
+    },
+    {
+      "german": "Achtung, auf Gleis 2 hat der Regionalexpress zehn Minuten Verspätung.",
+      "dutch": "Let op, op spoor 2 heeft de sneltrein tien minuten vertraging.",
+      "notes": "Achtung = let op (typische omroep)",
+      "category": "züge"
+    },
+    {
+      "german": "Ich muss in Offenburg umsteigen, um nach Freiburg zu kommen.",
+      "dutch": "Ik moet in Offenburg overstappen om naar Freiburg te komen.",
+      "notes": "um ... zu + Infinitiv = om ... te + infinitief",
+      "category": "züge"
+    },
+    {
+      "german": "Mein Flug nach Amsterdam geht um 14 Uhr ab EuroAirport.",
+      "dutch": "Mijn vlucht naar Amsterdam vertrekt om 14 uur vanaf EuroAirport.",
+      "notes": "EuroAirport = luchthaven bij Basel/Freiburg",
+      "category": "flughafen"
+    },
+    {
+      "german": "Bitte zeigen Sie Ihren Reisepass und Ihre Bordkarte.",
+      "dutch": "Laat alstublieft uw paspoort en uw instapkaart zien.",
+      "notes": "zeigen = laten zien / tonen",
+      "category": "flughafen"
+    },
+    {
+      "german": "Mein Gepäck ist leider nicht angekommen.",
+      "dutch": "Mijn bagage is helaas niet aangekomen.",
+      "notes": "leider = helaas",
+      "category": "flughafen"
+    },
+    {
+      "german": "Auf der Autobahn ist Stau wegen eines Unfalls.",
+      "dutch": "Op de snelweg is er een file vanwege een ongeluk.",
+      "notes": "wegen + Genitiv = vanwege",
+      "category": "auto"
+    },
+    {
+      "german": "Wo ist die nächste Tankstelle?",
+      "dutch": "Waar is het dichtstbijzijnde tankstation?",
+      "notes": "nächste = dichtstbijzijnde",
+      "category": "auto"
+    },
+    {
+      "german": "Am Wochenende möchte ich zum Titisee wandern.",
+      "dutch": "In het weekend wil ik naar de Titisee wandelen.",
+      "notes": "Titisee = meer in het Zwarte Woud bij Freiburg",
+      "category": "schwarzwald"
+    },
+    {
+      "german": "Der Aussichtspunkt auf dem Schauinsland ist wunderschön.",
+      "dutch": "Het uitzichtpunt op de Schauinsland is prachtig.",
+      "notes": "wunderschön = prachtig",
+      "category": "schwarzwald"
+    },
+    {
+      "german": "Man kann mit der Seilbahn auf den Schauinsland fahren.",
+      "dutch": "Je kunt met de kabelbaan naar de Schauinsland gaan.",
+      "notes": "die Seilbahn = de kabelbaan",
+      "category": "schwarzwald"
+    },
+    {
+      "german": "Ich möchte ein Einzelzimmer für zwei Nächte buchen.",
+      "dutch": "Ik wil een eenpersoonskamer voor twee nachten boeken.",
+      "notes": "buchen = boeken/reserveren",
+      "category": "unterkunft"
+    },
+    {
+      "german": "Kann ich die Reservierung noch stornieren?",
+      "dutch": "Kan ik de reservering nog annuleren?",
+      "notes": "stornieren = annuleren",
+      "category": "unterkunft"
+    }
+  ]
+}

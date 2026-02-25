@@ -1,0 +1,110 @@
+{
+  "title": "A2→B1 – Communicatie, e-mail & telefoon",
+  "items": [
+    {
+      "sentence": "___ Frau Müller, ich schreibe Ihnen wegen meiner Bewerbung.",
+      "answer": "Sehr geehrte",
+      "hint": "Geachte (formele aanhef voor vrouw)",
+      "dutch_translation": "Geachte mevrouw Müller, ik schrijf u met betrekking tot mijn sollicitatie.",
+      "category": "formell"
+    },
+    {
+      "sentence": "Im ___ finden Sie meinen Lebenslauf.",
+      "answer": "Anhang",
+      "hint": "de bijlage (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "In de bijlage vindt u mijn cv.",
+      "category": "formell"
+    },
+    {
+      "sentence": "___ Sie mir bitte die Unterlagen per E-Mail schicken?",
+      "answer": "Könnten",
+      "hint": "Zou u ... kunnen (Konjunktiv II van können, formeel)",
+      "dutch_translation": "Zou u mij de documenten per e-mail kunnen sturen?",
+      "category": "formell"
+    },
+    {
+      "sentence": "Mit freundlichen ___",
+      "answer": "Grüßen",
+      "hint": "groeten (standaard afsluiting formele e-mail)",
+      "dutch_translation": "Met vriendelijke groeten",
+      "category": "formell"
+    },
+    {
+      "sentence": "Ich ___ an, um einen Termin zu vereinbaren.",
+      "answer": "rufe",
+      "hint": "bellen (anrufen, scheidbaar, 1e persoon enkelvoud)",
+      "dutch_translation": "Ik bel om een afspraak te maken.",
+      "category": "telefon"
+    },
+    {
+      "sentence": "Können Sie mich bitte mit Herrn Schmidt ___?",
+      "answer": "verbinden",
+      "hint": "doorverbinden (infinitief)",
+      "dutch_translation": "Kunt u mij alstublieft doorverbinden met meneer Schmidt?",
+      "category": "telefon"
+    },
+    {
+      "sentence": "Er ist gerade nicht da. Soll er Sie ___?",
+      "answer": "zurückrufen",
+      "hint": "terugbellen (infinitief)",
+      "dutch_translation": "Hij is er op dit moment niet. Moet hij u terugbellen?",
+      "category": "telefon"
+    },
+    {
+      "sentence": "Ich habe eine Nachricht auf der ___ hinterlassen.",
+      "answer": "Mailbox",
+      "hint": "de voicemail (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik heb een bericht op de voicemail achtergelaten.",
+      "category": "telefon"
+    },
+    {
+      "sentence": "Sollen wir uns ___ oder siezen?",
+      "answer": "duzen",
+      "hint": "tutoyeren / jij zeggen (infinitief)",
+      "dutch_translation": "Moeten we jij/je of u zeggen?",
+      "category": "register"
+    },
+    {
+      "sentence": "Ich möchte mich kurz ___: Ich bin Victor.",
+      "answer": "vorstellen",
+      "hint": "voorstellen (sich vorstellen = zich voorstellen)",
+      "dutch_translation": "Ik wil me kort voorstellen: ik ben Victor.",
+      "category": "register"
+    },
+    {
+      "sentence": "Ich ___ mich für die Verspätung.",
+      "answer": "entschuldige",
+      "hint": "verontschuldig (sich entschuldigen, 1e persoon)",
+      "dutch_translation": "Ik verontschuldig me voor de vertraging.",
+      "category": "formell"
+    },
+    {
+      "sentence": "Vielen Dank für Ihre schnelle ___.",
+      "answer": "Antwort",
+      "hint": "het antwoord (vrouwelijk in het Duits! die Antwort)",
+      "dutch_translation": "Hartelijk dank voor uw snelle antwoord.",
+      "category": "formell"
+    },
+    {
+      "sentence": "Ich möchte die ___ für den Termin bestätigen.",
+      "answer": "Zusage",
+      "hint": "de toezegging / bevestiging (vrouwelijk)",
+      "dutch_translation": "Ik wil de toezegging voor de afspraak bevestigen.",
+      "category": "formell"
+    },
+    {
+      "sentence": "In Deutschland ist es üblich, im Geschäftsleben zu ___.",
+      "answer": "siezen",
+      "hint": "u zeggen / vousvoyeren (infinitief)",
+      "dutch_translation": "In Duitsland is het gebruikelijk om in het zakenleven u te zeggen.",
+      "category": "register"
+    },
+    {
+      "sentence": "Ich möchte eine ___ an meinen Professor schreiben.",
+      "answer": "E-Mail",
+      "hint": "de e-mail (vrouwelijk zelfstandig naamwoord in het Duits)",
+      "dutch_translation": "Ik wil een e-mail aan mijn professor schrijven.",
+      "category": "kommunikation"
+    }
+  ]
+}

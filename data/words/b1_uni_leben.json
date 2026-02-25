@@ -1,0 +1,41 @@
+{
+  "title": "B1 – Universiteit & academisch leven",
+  "items": [
+    {"german": "die Vorlesung", "dutch": "het hoorcollege", "category": "studium"},
+    {"german": "das Seminar", "dutch": "het werkcollege / het seminar", "category": "studium"},
+    {"german": "die Übung", "dutch": "de oefening / het practicum", "category": "studium"},
+    {"german": "die Klausur", "dutch": "het tentamen", "category": "studium"},
+    {"german": "die Prüfung", "dutch": "het examen", "category": "studium"},
+    {"german": "die Hausarbeit", "dutch": "het werkstuk", "category": "studium"},
+    {"german": "die Abschlussarbeit", "dutch": "de scriptie / het eindwerk", "category": "studium"},
+    {"german": "die Doktorarbeit / Dissertation", "dutch": "het proefschrift / de dissertatie", "category": "studium"},
+    {"german": "promovieren", "dutch": "promoveren", "category": "studium"},
+    {"german": "der Doktorand / die Doktorandin", "dutch": "de promovendus / de promovenda", "category": "studium"},
+    {"german": "der Betreuer", "dutch": "de begeleider", "category": "studium"},
+    {"german": "der Professor / die Professorin", "dutch": "de professor / de hoogleraar", "category": "studium"},
+
+    {"german": "die Mensa", "dutch": "de mensa / de kantine", "category": "campus"},
+    {"german": "die Fachbibliothek", "dutch": "de vakbibliotheek", "category": "campus"},
+    {"german": "der Hörsaal", "dutch": "de collegezaal", "category": "campus"},
+    {"german": "das Labor", "dutch": "het laboratorium / het lab", "category": "campus"},
+    {"german": "das Sekretariat", "dutch": "het secretariaat", "category": "campus"},
+    {"german": "das Dekanat", "dutch": "het decanaat", "category": "campus"},
+    {"german": "die Sprechstunde", "dutch": "het spreekuur", "category": "campus"},
+    {"german": "der Studierendenausweis", "dutch": "de studentenkaart", "category": "campus"},
+    {"german": "das Semester", "dutch": "het semester", "category": "campus"},
+    {"german": "die Semesterferien", "dutch": "de semestervakantie", "category": "campus"},
+
+    {"german": "die Forschung", "dutch": "het onderzoek", "category": "forschung"},
+    {"german": "forschen", "dutch": "onderzoek doen", "category": "forschung"},
+    {"german": "die Veröffentlichung / Publikation", "dutch": "de publicatie", "category": "forschung"},
+    {"german": "der Vortrag", "dutch": "de presentatie / de lezing", "category": "forschung"},
+    {"german": "die Konferenz / Tagung", "dutch": "de conferentie / het congres", "category": "forschung"},
+    {"german": "das Stipendium", "dutch": "de beurs", "category": "forschung"},
+    {"german": "der Antrag", "dutch": "de aanvraag", "category": "forschung"},
+    {"german": "die Arbeitsgruppe", "dutch": "de werkgroep / de onderzoeksgroep", "category": "forschung"},
+    {"german": "der Lehrstuhl", "dutch": "de leerstoel", "category": "forschung"},
+    {"german": "die Fakultät", "dutch": "de faculteit", "category": "forschung"},
+    {"german": "die Chemie", "dutch": "de scheikunde / de chemie", "category": "forschung"},
+    {"german": "die Naturwissenschaften", "dutch": "de natuurwetenschappen", "category": "forschung"}
+  ]
+}

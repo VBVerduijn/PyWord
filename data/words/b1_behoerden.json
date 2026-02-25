@@ -1,0 +1,43 @@
+{
+  "title": "B1 – Bureaucratie, Anmeldung & verzekering",
+  "items": [
+    {"german": "das Bürgeramt / Bürgerbüro", "dutch": "het gemeentehuis / de burgerlijke stand", "category": "behörden"},
+    {"german": "die Ausländerbehörde", "dutch": "de vreemdelingendienst / IND", "category": "behörden"},
+    {"german": "das Formular", "dutch": "het formulier", "category": "behörden"},
+    {"german": "ausfüllen", "dutch": "invullen", "category": "behörden"},
+    {"german": "unterschreiben", "dutch": "ondertekenen", "category": "behörden"},
+    {"german": "der Antrag", "dutch": "de aanvraag", "category": "behörden"},
+    {"german": "einen Antrag stellen", "dutch": "een aanvraag indienen", "category": "behörden"},
+    {"german": "die Genehmigung", "dutch": "de vergunning / de toestemming", "category": "behörden"},
+    {"german": "die Bescheinigung", "dutch": "het attest / het certificaat", "category": "behörden"},
+    {"german": "beglaubigen", "dutch": "waarmerken / legaliseren", "category": "behörden"},
+    {"german": "die Beglaubigung", "dutch": "de waarmerking / de legalisatie", "category": "behörden"},
+
+    {"german": "der Personalausweis", "dutch": "de identiteitskaart", "category": "dokumente"},
+    {"german": "der Reisepass", "dutch": "het paspoort", "category": "dokumente"},
+    {"german": "die Aufenthaltserlaubnis", "dutch": "de verblijfsvergunning", "category": "dokumente"},
+    {"german": "das Visum", "dutch": "het visum", "category": "dokumente"},
+    {"german": "die Geburtsurkunde", "dutch": "de geboorteakte", "category": "dokumente"},
+    {"german": "das Führungszeugnis", "dutch": "de verklaring omtrent het gedrag (VOG)", "category": "dokumente"},
+    {"german": "die Steuer-ID", "dutch": "het belastingnummer", "category": "dokumente"},
+    {"german": "die Sozialversicherungsnummer", "dutch": "het burgerservicenummer (BSN)", "category": "dokumente"},
+
+    {"german": "die Krankenversicherung", "dutch": "de zorgverzekering", "category": "versicherung"},
+    {"german": "die Haftpflichtversicherung", "dutch": "de aansprakelijkheidsverzekering", "category": "versicherung"},
+    {"german": "die Rentenversicherung", "dutch": "de pensioenverzekering", "category": "versicherung"},
+    {"german": "der Beitrag", "dutch": "de premie / de bijdrage", "category": "versicherung"},
+    {"german": "gesetzlich versichert", "dutch": "wettelijk verzekerd", "category": "versicherung"},
+    {"german": "privat versichert", "dutch": "particulier verzekerd", "category": "versicherung"},
+    {"german": "die AOK", "dutch": "de AOK (Duitse zorgverzekeraar)", "category": "versicherung"},
+    {"german": "der Versicherungsschutz", "dutch": "de verzekeringsdekking", "category": "versicherung"},
+
+    {"german": "das Bankkonto", "dutch": "de bankrekening", "category": "finanzen"},
+    {"german": "das Girokonto", "dutch": "de betaalrekening", "category": "finanzen"},
+    {"german": "die Überweisung", "dutch": "de overboeking", "category": "finanzen"},
+    {"german": "der Dauerauftrag", "dutch": "de automatische overboeking", "category": "finanzen"},
+    {"german": "die Lastschrift", "dutch": "de automatische incasso", "category": "finanzen"},
+    {"german": "die EC-Karte / Girokarte", "dutch": "de pinpas", "category": "finanzen"},
+    {"german": "die IBAN", "dutch": "het IBAN-nummer", "category": "finanzen"},
+    {"german": "die Steuererklärung", "dutch": "de belastingaangifte", "category": "finanzen"}
+  ]
+}

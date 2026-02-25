@@ -1,0 +1,101 @@
+{
+  "title": "B1 – Meningen, discussie & argumentatie",
+  "items": [
+    {
+      "german": "Meiner Meinung nach ist es wichtig, eine Fremdsprache zu lernen.",
+      "dutch": "Naar mijn mening is het belangrijk om een vreemde taal te leren.",
+      "notes": "meiner Meinung nach = naar mijn mening",
+      "category": "meinungen"
+    },
+    {
+      "german": "Ich finde, dass das Deutschlandticket eine gute Idee ist.",
+      "dutch": "Ik vind dat het Deutschlandticket een goed idee is.",
+      "notes": "ich finde, dass = ik vind dat (bijzin!)",
+      "category": "meinungen"
+    },
+    {
+      "german": "Da bin ich anderer Meinung.",
+      "dutch": "Daar ben ik het niet mee eens / Ik heb een andere mening.",
+      "notes": "anderer Meinung sein = een andere mening hebben",
+      "category": "meinungen"
+    },
+    {
+      "german": "Damit bin ich einverstanden.",
+      "dutch": "Daar ben ik het mee eens.",
+      "notes": "einverstanden sein = het eens zijn",
+      "category": "meinungen"
+    },
+    {
+      "german": "Einerseits ist das Studium in Deutschland günstig, andererseits sind die Lebenskosten hoch.",
+      "dutch": "Enerzijds is studeren in Duitsland goedkoop, anderzijds zijn de kosten van levensonderhoud hoog.",
+      "notes": "einerseits ... andererseits = enerzijds ... anderzijds",
+      "category": "argumentation"
+    },
+    {
+      "german": "Obwohl es schwierig ist, möchte ich trotzdem Deutsch lernen.",
+      "dutch": "Hoewel het moeilijk is, wil ik toch Duits leren.",
+      "notes": "obwohl = hoewel (bijzin), trotzdem = toch",
+      "category": "argumentation"
+    },
+    {
+      "german": "Ein Vorteil von Freiburg ist die Nähe zum Schwarzwald.",
+      "dutch": "Een voordeel van Freiburg is de nabijheid tot het Zwarte Woud.",
+      "notes": "der Vorteil = het voordeel, die Nähe = de nabijheid",
+      "category": "argumentation"
+    },
+    {
+      "german": "Außerdem hat Freiburg eine sehr gute Universität.",
+      "dutch": "Bovendien heeft Freiburg een heel goede universiteit.",
+      "notes": "außerdem = bovendien",
+      "category": "argumentation"
+    },
+    {
+      "german": "Deshalb habe ich mich entschieden, nach Deutschland zu ziehen.",
+      "dutch": "Daarom heb ik besloten naar Duitsland te verhuizen.",
+      "notes": "deshalb = daarom, sich entscheiden = besluiten",
+      "category": "argumentation"
+    },
+    {
+      "german": "Ich schlage vor, dass wir das Problem gemeinsam lösen.",
+      "dutch": "Ik stel voor dat we het probleem samen oplossen.",
+      "notes": "vorschlagen = voorstellen (bijzin na dass)",
+      "category": "diskussion"
+    },
+    {
+      "german": "Können Sie das bitte genauer erklären?",
+      "dutch": "Kunt u dat alstublieft nauwkeuriger uitleggen?",
+      "notes": "genauer = nauwkeuriger / preciezer",
+      "category": "diskussion"
+    },
+    {
+      "german": "Ich bezweifle, dass das die beste Lösung ist.",
+      "dutch": "Ik betwijfel of dat de beste oplossing is.",
+      "notes": "bezweifeln = betwijfelen",
+      "category": "diskussion"
+    },
+    {
+      "german": "Ich bin davon überzeugt, dass erneuerbare Energien wichtig sind.",
+      "dutch": "Ik ben ervan overtuigd dat hernieuwbare energie belangrijk is.",
+      "notes": "überzeugt sein = overtuigd zijn",
+      "category": "diskussion"
+    },
+    {
+      "german": "Können wir einen Kompromiss finden?",
+      "dutch": "Kunnen we een compromis vinden?",
+      "notes": "der Kompromiss = het compromis",
+      "category": "diskussion"
+    },
+    {
+      "german": "Ich halte das für sinnvoll, weil es Zeit spart.",
+      "dutch": "Ik vind dat zinvol, omdat het tijd bespaart.",
+      "notes": "etwas für sinnvoll halten = iets zinvol vinden",
+      "category": "bewertung"
+    },
+    {
+      "german": "Im Vergleich zu den Niederlanden ist das Essen in Deutschland günstiger.",
+      "dutch": "In vergelijking met Nederland is het eten in Duitsland goedkoper.",
+      "notes": "im Vergleich zu = in vergelijking met",
+      "category": "bewertung"
+    }
+  ]
+}

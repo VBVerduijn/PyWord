@@ -1,0 +1,110 @@
+{
+  "title": "A2 – Gezondheid & doktersbezoek",
+  "items": [
+    {
+      "sentence": "Ich habe seit gestern ___.",
+      "answer": "Kopfschmerzen",
+      "hint": "hoofdpijn (meervoud, geen lidwoord nodig)",
+      "dutch_translation": "Ik heb sinds gisteren hoofdpijn.",
+      "category": "beschwerden"
+    },
+    {
+      "sentence": "Mir ist schlecht, ich glaube, ich habe ___.",
+      "answer": "Fieber",
+      "hint": "koorts (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Ik voel me niet goed, ik geloof dat ik koorts heb.",
+      "category": "beschwerden"
+    },
+    {
+      "sentence": "Mein Hals tut ___, ich kann kaum schlucken.",
+      "answer": "weh",
+      "hint": "pijn (wehtun = pijn doen)",
+      "dutch_translation": "Mijn keel doet pijn, ik kan nauwelijks slikken.",
+      "category": "beschwerden"
+    },
+    {
+      "sentence": "Ich habe mich beim Sport am Bein ___.",
+      "answer": "verletzt",
+      "hint": "verwond (Partizip II van sich verletzen)",
+      "dutch_translation": "Ik heb me bij het sporten aan mijn been verwond.",
+      "category": "beschwerden"
+    },
+    {
+      "sentence": "Ich hätte gern einen ___ beim Arzt.",
+      "answer": "Termin",
+      "hint": "de afspraak (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik zou graag een afspraak bij de dokter willen.",
+      "category": "arztbesuch"
+    },
+    {
+      "sentence": "Haben Sie Ihre ___ dabei?",
+      "answer": "Versicherungskarte",
+      "hint": "de verzekeringskaart (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Heeft u uw verzekeringskaart bij u?",
+      "category": "arztbesuch"
+    },
+    {
+      "sentence": "Bitte nehmen Sie im ___ Platz.",
+      "answer": "Wartezimmer",
+      "hint": "de wachtkamer (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Neemt u alstublieft plaats in de wachtkamer.",
+      "category": "arztbesuch"
+    },
+    {
+      "sentence": "Der Arzt hat mir ein ___ geschrieben.",
+      "answer": "Rezept",
+      "hint": "het recept (voor medicijnen, onzijdig)",
+      "dutch_translation": "De dokter heeft een recept voor me geschreven.",
+      "category": "arztbesuch"
+    },
+    {
+      "sentence": "Sie müssen diese ___ dreimal am Tag nehmen.",
+      "answer": "Tabletten",
+      "hint": "pillen / tabletten (meervoud)",
+      "dutch_translation": "U moet deze pillen drie keer per dag innemen.",
+      "category": "arztbesuch"
+    },
+    {
+      "sentence": "Ich muss mich bei einer ___ anmelden.",
+      "answer": "Krankenkasse",
+      "hint": "de zorgverzekering (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik moet me bij een zorgverzekering aanmelden.",
+      "category": "versicherung"
+    },
+    {
+      "sentence": "Ich habe eine ___ gegen Nüsse.",
+      "answer": "Allergie",
+      "hint": "de allergie (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik heb een allergie voor noten.",
+      "category": "beschwerden"
+    },
+    {
+      "sentence": "Wo ist die nächste ___?",
+      "answer": "Apotheke",
+      "hint": "de apotheek (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Waar is de dichtstbijzijnde apotheek?",
+      "category": "apotheke"
+    },
+    {
+      "sentence": "Ich brauche ein ___ gegen Husten.",
+      "answer": "Medikament",
+      "hint": "het medicijn (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Ik heb een medicijn tegen hoest nodig.",
+      "category": "apotheke"
+    },
+    {
+      "sentence": "Mein ___ tut weh, ich war zu lange am Computer.",
+      "answer": "Rücken",
+      "hint": "de rug (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Mijn rug doet pijn, ik zat te lang achter de computer.",
+      "category": "beschwerden"
+    },
+    {
+      "sentence": "Sie sollten sich ein paar Tage ___.",
+      "answer": "ausruhen",
+      "hint": "uitrusten (infinitief, reflexief: sich ausruhen)",
+      "dutch_translation": "U zou een paar dagen moeten uitrusten.",
+      "category": "arztbesuch"
+    }
+  ]
+}

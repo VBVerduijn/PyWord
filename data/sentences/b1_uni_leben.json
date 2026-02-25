@@ -1,0 +1,101 @@
+{
+  "title": "B1 – Universiteit & academisch leven",
+  "items": [
+    {
+      "german": "Ich promoviere an der Albert-Ludwigs-Universität Freiburg.",
+      "dutch": "Ik promoveer aan de Albert-Ludwigs-Universiteit Freiburg.",
+      "notes": "promovieren = promoveren",
+      "category": "studium"
+    },
+    {
+      "german": "Mein Betreuer ist Professor für supramolekulare Chemie.",
+      "dutch": "Mijn begeleider is professor in de supramoleculaire chemie.",
+      "notes": "der Betreuer = de begeleider",
+      "category": "studium"
+    },
+    {
+      "german": "Die Vorlesung findet dienstags und donnerstags im Hörsaal 1 statt.",
+      "dutch": "Het hoorcollege vindt dinsdag en donderdag in collegezaal 1 plaats.",
+      "notes": "stattfinden = plaatsvinden",
+      "category": "studium"
+    },
+    {
+      "german": "Ich muss mich noch für die Prüfung anmelden.",
+      "dutch": "Ik moet me nog inschrijven voor het examen.",
+      "notes": "sich anmelden für = zich inschrijven voor",
+      "category": "studium"
+    },
+    {
+      "german": "Die Semesterferien beginnen Mitte Februar.",
+      "dutch": "De semestervakantie begint half februari.",
+      "notes": "Mitte = half / midden",
+      "category": "studium"
+    },
+    {
+      "german": "Ich esse mittags immer in der Mensa.",
+      "dutch": "Ik eet halverwege de dag altijd in de mensa.",
+      "notes": "mittags = halverwege de dag / 's middags",
+      "category": "campus"
+    },
+    {
+      "german": "Ich muss mein Buch in der Fachbibliothek abholen.",
+      "dutch": "Ik moet mijn boek in de vakbibliotheek ophalen.",
+      "notes": "abholen = ophalen",
+      "category": "campus"
+    },
+    {
+      "german": "Das Sekretariat hat montags bis freitags von 9 bis 12 Uhr geöffnet.",
+      "dutch": "Het secretariaat is maandag tot vrijdag van 9 tot 12 uur geopend.",
+      "notes": "geöffnet = geopend",
+      "category": "campus"
+    },
+    {
+      "german": "Ich habe morgen Sprechstunde bei meinem Professor.",
+      "dutch": "Ik heb morgen spreekuur bij mijn professor.",
+      "notes": "die Sprechstunde = het spreekuur",
+      "category": "campus"
+    },
+    {
+      "german": "Unsere Arbeitsgruppe trifft sich jeden Montag zur Besprechung.",
+      "dutch": "Onze onderzoeksgroep komt elke maandag samen voor een vergadering.",
+      "notes": "sich treffen = samenkomen / ontmoeten",
+      "category": "forschung"
+    },
+    {
+      "german": "Ich habe meine Forschungsergebnisse auf der Konferenz vorgestellt.",
+      "dutch": "Ik heb mijn onderzoeksresultaten op de conferentie gepresenteerd.",
+      "notes": "vorstellen = presenteren, Ergebnisse = resultaten",
+      "category": "forschung"
+    },
+    {
+      "german": "Wir haben eine neue Veröffentlichung in einer Fachzeitschrift.",
+      "dutch": "We hebben een nieuwe publicatie in een vaktijdschrift.",
+      "notes": "Fachzeitschrift = vaktijdschrift",
+      "category": "forschung"
+    },
+    {
+      "german": "Ich bewerbe mich um ein Stipendium der DFG.",
+      "dutch": "Ik solliciteer naar een beurs van de DFG.",
+      "notes": "DFG = Deutsche Forschungsgemeinschaft (NWO-equivalent)",
+      "category": "forschung"
+    },
+    {
+      "german": "Nächste Woche halte ich einen Vortrag über meine Dissertation.",
+      "dutch": "Volgende week geef ik een presentatie over mijn dissertatie.",
+      "notes": "einen Vortrag halten = een presentatie geven",
+      "category": "forschung"
+    },
+    {
+      "german": "Ich brauche meinen Studierendenausweis für die Mensa.",
+      "dutch": "Ik heb mijn studentenkaart nodig voor de mensa.",
+      "notes": "Studierendenausweis = studentenkaart",
+      "category": "campus"
+    },
+    {
+      "german": "An welcher Fakultät studierst du?",
+      "dutch": "Aan welke faculteit studeer je?",
+      "notes": "die Fakultät = de faculteit",
+      "category": "studium"
+    }
+  ]
+}

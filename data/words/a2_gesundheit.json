@@ -1,0 +1,44 @@
+{
+  "title": "A2 – Gezondheid & lichaam",
+  "items": [
+    {"german": "der Kopf", "dutch": "het hoofd", "category": "körper"},
+    {"german": "der Arm", "dutch": "de arm", "category": "körper"},
+    {"german": "das Bein", "dutch": "het been", "category": "körper"},
+    {"german": "die Hand", "dutch": "de hand", "category": "körper"},
+    {"german": "der Fuß", "dutch": "de voet", "category": "körper"},
+    {"german": "der Rücken", "dutch": "de rug", "category": "körper"},
+    {"german": "der Bauch", "dutch": "de buik", "category": "körper"},
+    {"german": "das Auge", "dutch": "het oog", "category": "körper"},
+    {"german": "das Ohr", "dutch": "het oor", "category": "körper"},
+    {"german": "der Mund", "dutch": "de mond", "category": "körper"},
+    {"german": "die Nase", "dutch": "de neus", "category": "körper"},
+    {"german": "der Zahn", "dutch": "de tand", "category": "körper"},
+
+    {"german": "der Arzt", "dutch": "de dokter / de arts", "category": "gesundheit"},
+    {"german": "die Ärztin", "dutch": "de (vrouwelijke) arts", "category": "gesundheit"},
+    {"german": "die Praxis", "dutch": "de praktijk / het spreekuur", "category": "gesundheit"},
+    {"german": "die Krankenkasse", "dutch": "de zorgverzekering", "category": "gesundheit"},
+    {"german": "die Versicherungskarte", "dutch": "de verzekeringskaart", "category": "gesundheit"},
+    {"german": "das Rezept", "dutch": "het recept (medicijn)", "category": "gesundheit"},
+    {"german": "das Medikament", "dutch": "het medicijn", "category": "gesundheit"},
+    {"german": "die Tablette", "dutch": "de tablet / de pil", "category": "gesundheit"},
+
+    {"german": "Kopfschmerzen", "dutch": "hoofdpijn", "category": "beschwerden"},
+    {"german": "Bauchschmerzen", "dutch": "buikpijn", "category": "beschwerden"},
+    {"german": "Halsschmerzen", "dutch": "keelpijn", "category": "beschwerden"},
+    {"german": "das Fieber", "dutch": "de koorts", "category": "beschwerden"},
+    {"german": "der Husten", "dutch": "de hoest", "category": "beschwerden"},
+    {"german": "der Schnupfen", "dutch": "de verkoudheid / de neusverkoudheid", "category": "beschwerden"},
+    {"german": "die Erkältung", "dutch": "de verkoudheid", "category": "beschwerden"},
+    {"german": "die Allergie", "dutch": "de allergie", "category": "beschwerden"},
+    {"german": "sich verletzen", "dutch": "zich verwonden / zich bezeren", "category": "beschwerden"},
+    {"german": "wehtun", "dutch": "pijn doen", "category": "beschwerden"},
+
+    {"german": "der Termin", "dutch": "de afspraak", "category": "arztbesuch"},
+    {"german": "das Wartezimmer", "dutch": "de wachtkamer", "category": "arztbesuch"},
+    {"german": "die Untersuchung", "dutch": "het onderzoek", "category": "arztbesuch"},
+    {"german": "die Sprechstunde", "dutch": "het spreekuur", "category": "arztbesuch"},
+    {"german": "gesund", "dutch": "gezond", "category": "arztbesuch"},
+    {"german": "krank", "dutch": "ziek", "category": "arztbesuch"}
+  ]
+}

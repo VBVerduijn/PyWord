@@ -1,0 +1,110 @@
+{
+  "title": "B1 – Werk, cultuur & collega's",
+  "items": [
+    {
+      "sentence": "Ich habe mich auf eine ___ als wissenschaftlicher Mitarbeiter beworben.",
+      "answer": "Stelle",
+      "hint": "de baan / de positie (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik heb gesolliciteerd op een functie als wetenschappelijk medewerker.",
+      "category": "bewerbung"
+    },
+    {
+      "sentence": "Das ___ ist nächsten Dienstag um zehn Uhr.",
+      "answer": "Vorstellungsgespräch",
+      "hint": "het sollicitatiegesprek (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Het sollicitatiegesprek is volgende dinsdag om tien uur.",
+      "category": "bewerbung"
+    },
+    {
+      "sentence": "Die ___ dauert sechs Monate.",
+      "answer": "Probezeit",
+      "hint": "de proeftijd (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "De proeftijd duurt zes maanden.",
+      "category": "vertrag"
+    },
+    {
+      "sentence": "Mein ___ läuft zunächst über zwei Jahre.",
+      "answer": "Arbeitsvertrag",
+      "hint": "het arbeidscontract (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Mijn arbeidscontract loopt in eerste instantie over twee jaar.",
+      "category": "vertrag"
+    },
+    {
+      "sentence": "Wir haben morgen eine wichtige ___ mit der Abteilung.",
+      "answer": "Besprechung",
+      "hint": "de vergadering (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "We hebben morgen een belangrijke vergadering met de afdeling.",
+      "category": "büro"
+    },
+    {
+      "sentence": "Ich muss den ___ bis Freitag fertigstellen.",
+      "answer": "Bericht",
+      "hint": "het rapport / het verslag (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik moet het rapport voor vrijdag af hebben.",
+      "category": "büro"
+    },
+    {
+      "sentence": "Die ___ für den Projektantrag endet nächste Woche.",
+      "answer": "Frist",
+      "hint": "de deadline / de termijn (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "De deadline voor de projectaanvraag is volgende week.",
+      "category": "büro"
+    },
+    {
+      "sentence": "Ich nehme mir nächsten Monat zwei Wochen ___.",
+      "answer": "Urlaub",
+      "hint": "de vakantie / het verlof (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik neem volgende maand twee weken vakantie op.",
+      "category": "arbeitsleben"
+    },
+    {
+      "sentence": "Ich muss mich heute ___. Ich habe Grippe.",
+      "answer": "krankmelden",
+      "hint": "ziekmelden (sich krankmelden = zich ziek melden)",
+      "dutch_translation": "Ik moet me vandaag ziek melden. Ik heb griep.",
+      "category": "arbeitsleben"
+    },
+    {
+      "sentence": "Endlich ___! Gehen wir ein Bier trinken?",
+      "answer": "Feierabend",
+      "hint": "einde werkdag (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Eindelijk klaar met werken! Gaan we een biertje drinken?",
+      "category": "arbeitsleben"
+    },
+    {
+      "sentence": "In unserer Abteilung arbeiten wir gut ___.",
+      "answer": "zusammen",
+      "hint": "samen (zusammenarbeiten = samenwerken)",
+      "dutch_translation": "Op onze afdeling werken we goed samen.",
+      "category": "teamarbeit"
+    },
+    {
+      "sentence": "Wer ist für dieses Projekt ___?",
+      "answer": "zuständig",
+      "hint": "verantwoordelijk / bevoegd",
+      "dutch_translation": "Wie is verantwoordelijk voor dit project?",
+      "category": "teamarbeit"
+    },
+    {
+      "sentence": "Durch die ___ kann ich meine Arbeitszeit flexibel einteilen.",
+      "answer": "Gleitzeit",
+      "hint": "de glijdende / flexibele werktijd (vrouwelijk)",
+      "dutch_translation": "Door de flexibele werktijd kan ik mijn werktijden flexibel indelen.",
+      "category": "arbeitsleben"
+    },
+    {
+      "sentence": "In der ___ besprechen wir den Fortschritt des Projekts.",
+      "answer": "Mittagspause",
+      "hint": "de lunchpauze (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "In de lunchpauze bespreken we de voortgang van het project.",
+      "category": "arbeitsleben"
+    },
+    {
+      "sentence": "Können wir die ___ zusammen vorbereiten?",
+      "answer": "Präsentation",
+      "hint": "de presentatie (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Kunnen we de presentatie samen voorbereiden?",
+      "category": "büro"
+    }
+  ]
+}

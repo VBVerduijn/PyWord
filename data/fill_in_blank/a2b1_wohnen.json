@@ -1,0 +1,110 @@
+{
+  "title": "A2→B1 – Wonen, huren & verhuizen",
+  "items": [
+    {
+      "sentence": "Ich suche eine Wohnung in der ___ der Universität.",
+      "answer": "Nähe",
+      "hint": "de buurt / de nabijheid (vrouwelijk, + Genitiv)",
+      "dutch_translation": "Ik zoek een woning in de buurt van de universiteit.",
+      "category": "wohnungssuche"
+    },
+    {
+      "sentence": "Die Wohnung kostet 550 Euro ___.",
+      "answer": "warm",
+      "hint": "inclusief bijkomende kosten",
+      "dutch_translation": "De woning kost 550 euro inclusief.",
+      "category": "wohnungssuche"
+    },
+    {
+      "sentence": "Ist die Wohnung ___ oder unmöbliert?",
+      "answer": "möbliert",
+      "hint": "gemeubileerd",
+      "dutch_translation": "Is de woning gemeubileerd of ongemeubileerd?",
+      "category": "wohnungssuche"
+    },
+    {
+      "sentence": "Wie hoch ist die ___?",
+      "answer": "Kaution",
+      "hint": "de borgsom / de waarborgsom (vrouwelijk)",
+      "dutch_translation": "Hoe hoog is de borgsom?",
+      "category": "wohnungssuche"
+    },
+    {
+      "sentence": "Ich wohne in einer ___ mit zwei Mitbewohnern.",
+      "answer": "WG",
+      "hint": "Wohngemeinschaft = gedeelde woning (afkorting)",
+      "dutch_translation": "Ik woon in een gedeelde woning met twee huisgenoten.",
+      "category": "wg"
+    },
+    {
+      "sentence": "Der ___ läuft über zwei Jahre.",
+      "answer": "Mietvertrag",
+      "hint": "het huurcontract (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Het huurcontract loopt over twee jaar.",
+      "category": "vertrag"
+    },
+    {
+      "sentence": "Die ___ sind in der Miete enthalten.",
+      "answer": "Nebenkosten",
+      "hint": "de servicekosten / de bijkomende kosten (meervoud)",
+      "dutch_translation": "De bijkomende kosten zitten in de huur.",
+      "category": "vertrag"
+    },
+    {
+      "sentence": "Die ___ beträgt drei Monate.",
+      "answer": "Kündigungsfrist",
+      "hint": "de opzegtermijn (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "De opzegtermijn bedraagt drie maanden.",
+      "category": "vertrag"
+    },
+    {
+      "sentence": "Ich ___ nächsten Monat nach Freiburg ___.",
+      "answer": "ziehe ... um",
+      "hint": "verhuizen (umziehen, scheidbaar, 1e persoon enkelvoud)",
+      "dutch_translation": "Ik verhuis volgende maand naar Freiburg.",
+      "category": "umzug"
+    },
+    {
+      "sentence": "Nach dem Einzug muss ich mich beim Bürgeramt ___.",
+      "answer": "anmelden",
+      "hint": "aanmelden / inschrijven (infinitief)",
+      "dutch_translation": "Na het intrekken moet ik me bij het gemeentehuis aanmelden.",
+      "category": "umzug"
+    },
+    {
+      "sentence": "Ich brauche eine ___ für die Universität.",
+      "answer": "Meldebescheinigung",
+      "hint": "het bewijs van inschrijving (vrouwelijk)",
+      "dutch_translation": "Ik heb een bewijs van inschrijving nodig voor de universiteit.",
+      "category": "umzug"
+    },
+    {
+      "sentence": "Wir müssen noch den ___ und das Internet anmelden.",
+      "answer": "Strom",
+      "hint": "de elektriciteit / de stroom (mannelijk)",
+      "dutch_translation": "We moeten nog de elektriciteit en het internet aanmelden.",
+      "category": "versorgung"
+    },
+    {
+      "sentence": "Die ___ in meiner Wohnung funktioniert nicht richtig.",
+      "answer": "Heizung",
+      "hint": "de verwarming (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "De verwarming in mijn woning werkt niet goed.",
+      "category": "versorgung"
+    },
+    {
+      "sentence": "Die Wohnung liegt im zweiten ___.",
+      "answer": "Stockwerk",
+      "hint": "de verdieping (onzijdig: das Stockwerk / die Etage)",
+      "dutch_translation": "De woning ligt op de tweede verdieping.",
+      "category": "wohnungssuche"
+    },
+    {
+      "sentence": "Die Wohnung hat auch einen ___ mit Blick auf den Garten.",
+      "answer": "Balkon",
+      "hint": "het balkon (mannelijk in het Duits!)",
+      "dutch_translation": "De woning heeft ook een balkon met uitzicht op de tuin.",
+      "category": "wohnungssuche"
+    }
+  ]
+}

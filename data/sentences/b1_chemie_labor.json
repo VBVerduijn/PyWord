@@ -1,0 +1,95 @@
+{
+  "title": "B1 – Chemie & laboratorium",
+  "items": [
+    {
+      "german": "Bitte ziehen Sie den Laborkittel und die Schutzbrille an.",
+      "dutch": "Trek alstublieft de labjas en de veiligheidsbril aan.",
+      "notes": "anziehen = aantrekken",
+      "category": "sicherheit"
+    },
+    {
+      "german": "Sie dürfen im Labor nicht essen oder trinken.",
+      "dutch": "U mag in het lab niet eten of drinken.",
+      "notes": "dürfen + nicht = mogen + niet",
+      "category": "sicherheit"
+    },
+    {
+      "german": "Bitte arbeiten Sie mit dieser Chemikalie nur unter dem Abzug.",
+      "dutch": "Werk alstublieft met deze chemische stof alleen in de zuurkast.",
+      "notes": "der Abzug = de zuurkast",
+      "category": "sicherheit"
+    },
+    {
+      "german": "Ich muss die Lösung mit einer Pipette dosieren.",
+      "dutch": "Ik moet de oplossing met een pipet doseren.",
+      "notes": "dosieren = doseren",
+      "category": "laborarbeit"
+    },
+    {
+      "german": "Die Reaktion findet in einem Erlenmeyerkolben statt.",
+      "dutch": "De reactie vindt plaats in een Erlenmeyer.",
+      "notes": "stattfinden = plaatsvinden",
+      "category": "laborarbeit"
+    },
+    {
+      "german": "Ich rühre die Lösung mit dem Magnetrührer um.",
+      "dutch": "Ik roer de oplossing om met de magneetroerder.",
+      "notes": "umrühren = omroeren",
+      "category": "laborarbeit"
+    },
+    {
+      "german": "Die Probe muss zehn Minuten bei Raumtemperatur stehen.",
+      "dutch": "Het monster moet tien minuten op kamertemperatuur staan.",
+      "notes": "die Probe = het monster, Raumtemperatur = kamertemperatuur",
+      "category": "laborarbeit"
+    },
+    {
+      "german": "Wir analysieren die Ergebnisse mit dem Massenspektrometer.",
+      "dutch": "We analyseren de resultaten met de massaspectrometer.",
+      "notes": "das Massenspektrometer = de massaspectrometer",
+      "category": "laborarbeit"
+    },
+    {
+      "german": "Bei der supramolekularen Chemie geht es um nicht-kovalente Wechselwirkungen.",
+      "dutch": "Bij de supramoleculaire chemie gaat het om niet-covalente wisselwerkingen.",
+      "notes": "es geht um = het gaat om",
+      "category": "fachsprache"
+    },
+    {
+      "german": "Die Wasserstoffbrückenbindungen spielen eine wichtige Rolle bei der Selbstorganisation.",
+      "dutch": "De waterstofbruggen spelen een belangrijke rol bij de zelforganisatie.",
+      "notes": "eine Rolle spielen = een rol spelen",
+      "category": "fachsprache"
+    },
+    {
+      "german": "Wir haben einen neuen Wirt-Gast-Komplex synthetisiert.",
+      "dutch": "We hebben een nieuw gastheer-gast-complex gesynthetiseerd.",
+      "notes": "synthetisieren = synthetiseren",
+      "category": "fachsprache"
+    },
+    {
+      "german": "Das Lösungsmittel muss vor der Reaktion getrocknet werden.",
+      "dutch": "Het oplosmiddel moet voor de reactie gedroogd worden.",
+      "notes": "trocknen = drogen (Passiv)",
+      "category": "laborarbeit"
+    },
+    {
+      "german": "Diese Substanz ist ätzend, bitte Handschuhe tragen!",
+      "dutch": "Deze stof is bijtend, draag alstublieft handschoenen!",
+      "notes": "ätzend = bijtend/corrosief",
+      "category": "sicherheit"
+    },
+    {
+      "german": "Wo befindet sich der Notausgang in diesem Gebäude?",
+      "dutch": "Waar bevindt zich de nooduitgang in dit gebouw?",
+      "notes": "sich befinden = zich bevinden",
+      "category": "sicherheit"
+    },
+    {
+      "german": "Ich muss die Ergebnisse in meinem Laborjournal notieren.",
+      "dutch": "Ik moet de resultaten in mijn laboratoriumdagboek noteren.",
+      "notes": "das Laborjournal = het laboratoriumdagboek",
+      "category": "laborarbeit"
+    }
+  ]
+}

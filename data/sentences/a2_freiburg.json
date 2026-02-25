@@ -1,0 +1,101 @@
+{
+  "title": "A2 – Freiburg & stadsoriëntatie",
+  "items": [
+    {
+      "german": "Ich wohne in Freiburg im Breisgau.",
+      "dutch": "Ik woon in Freiburg im Breisgau.",
+      "notes": "im Breisgau = in de Breisgau (regio)",
+      "category": "freiburg"
+    },
+    {
+      "german": "Das Freiburger Münster ist sehr beeindruckend.",
+      "dutch": "Het Freiburger Münster is heel indrukwekkend.",
+      "notes": "beeindruckend = indrukwekkend",
+      "category": "freiburg"
+    },
+    {
+      "german": "Auf dem Marktplatz gibt es jeden Tag einen Markt.",
+      "dutch": "Op het marktplein is er elke dag een markt.",
+      "notes": "es gibt = er is/zijn",
+      "category": "freiburg"
+    },
+    {
+      "german": "Die Bächle in der Altstadt sind typisch für Freiburg.",
+      "dutch": "De Bächle in de oude binnenstad zijn typisch voor Freiburg.",
+      "notes": "Bächle = kleine waterkanalen in Freiburg",
+      "category": "freiburg"
+    },
+    {
+      "german": "Freiburg liegt am Rand des Schwarzwalds.",
+      "dutch": "Freiburg ligt aan de rand van het Zwarte Woud.",
+      "notes": "am Rand = aan de rand",
+      "category": "freiburg"
+    },
+    {
+      "german": "Entschuldigung, wo ist die nächste Haltestelle?",
+      "dutch": "Pardon, waar is de dichtstbijzijnde halte?",
+      "notes": "nächste = dichtstbijzijnde",
+      "category": "orientierung"
+    },
+    {
+      "german": "Gehen Sie geradeaus und dann an der Kreuzung rechts.",
+      "dutch": "Ga rechtdoor en dan bij het kruispunt rechtsaf.",
+      "notes": "an der Kreuzung = bij het kruispunt",
+      "category": "orientierung"
+    },
+    {
+      "german": "Die Apotheke ist gegenüber der Bäckerei.",
+      "dutch": "De apotheek is tegenover de bakker.",
+      "notes": "gegenüber + Dativ",
+      "category": "orientierung"
+    },
+    {
+      "german": "Die Bibliothek ist zwischen dem Rathaus und der Post.",
+      "dutch": "De bibliotheek is tussen het stadhuis en het postkantoor.",
+      "notes": "zwischen + Dativ (locatie)",
+      "category": "orientierung"
+    },
+    {
+      "german": "Welche Straßenbahn fährt zum Hauptbahnhof?",
+      "dutch": "Welke tram gaat naar het hoofdstation?",
+      "notes": "welche = welke",
+      "category": "öpnv"
+    },
+    {
+      "german": "Ich brauche eine Monatskarte für die Straßenbahn.",
+      "dutch": "Ik heb een maandabonnement nodig voor de tram.",
+      "notes": "Monatskarte = maandabonnement",
+      "category": "öpnv"
+    },
+    {
+      "german": "Sie müssen an der nächsten Haltestelle umsteigen.",
+      "dutch": "U moet bij de volgende halte overstappen.",
+      "notes": "umsteigen = overstappen",
+      "category": "öpnv"
+    },
+    {
+      "german": "Die Linie 1 fährt direkt zur Universität.",
+      "dutch": "Lijn 1 gaat direct naar de universiteit.",
+      "notes": "direkt = direct",
+      "category": "öpnv"
+    },
+    {
+      "german": "Der Zug hat zehn Minuten Verspätung.",
+      "dutch": "De trein heeft tien minuten vertraging.",
+      "notes": "die Verspätung = de vertraging",
+      "category": "öpnv"
+    },
+    {
+      "german": "Gibt es hier in der Nähe eine Drogerie?",
+      "dutch": "Is er hier in de buurt een drogisterij?",
+      "notes": "in der Nähe = in de buurt",
+      "category": "geschäfte"
+    },
+    {
+      "german": "Ich muss noch zur Post, um ein Paket abzuschicken.",
+      "dutch": "Ik moet nog naar de post om een pakketje te versturen.",
+      "notes": "abschicken = versturen",
+      "category": "geschäfte"
+    }
+  ]
+}

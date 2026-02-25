@@ -1,0 +1,44 @@
+{
+  "title": "B1 – Nieuws, media & maatschappij",
+  "items": [
+    {"german": "die Nachrichten", "dutch": "het nieuws", "category": "medien"},
+    {"german": "die Zeitung", "dutch": "de krant", "category": "medien"},
+    {"german": "die Zeitschrift", "dutch": "het tijdschrift", "category": "medien"},
+    {"german": "der Artikel", "dutch": "het artikel", "category": "medien"},
+    {"german": "die Überschrift", "dutch": "de kop / de titel", "category": "medien"},
+    {"german": "der Bericht", "dutch": "het bericht / het verslag", "category": "medien"},
+    {"german": "die Sendung", "dutch": "de uitzending / het programma", "category": "medien"},
+    {"german": "der Podcast", "dutch": "de podcast", "category": "medien"},
+    {"german": "die Tagesschau", "dutch": "de Tagesschau (Duits journaal)", "category": "medien"},
+
+    {"german": "die Politik", "dutch": "de politiek", "category": "politik"},
+    {"german": "die Regierung", "dutch": "de regering", "category": "politik"},
+    {"german": "die Wahl", "dutch": "de verkiezing / de stemming", "category": "politik"},
+    {"german": "wählen", "dutch": "kiezen / stemmen", "category": "politik"},
+    {"german": "der Bundestag", "dutch": "de Bondsdag (Duits parlement)", "category": "politik"},
+    {"german": "das Bundesland", "dutch": "de deelstaat", "category": "politik"},
+    {"german": "Baden-Württemberg", "dutch": "Baden-Württemberg (deelstaat)", "category": "politik"},
+    {"german": "das Gesetz", "dutch": "de wet", "category": "politik"},
+    {"german": "die Demokratie", "dutch": "de democratie", "category": "politik"},
+
+    {"german": "die Umwelt", "dutch": "het milieu", "category": "gesellschaft"},
+    {"german": "der Klimawandel", "dutch": "de klimaatverandering", "category": "gesellschaft"},
+    {"german": "die Nachhaltigkeit", "dutch": "de duurzaamheid", "category": "gesellschaft"},
+    {"german": "die Energie", "dutch": "de energie", "category": "gesellschaft"},
+    {"german": "die erneuerbare Energie", "dutch": "de hernieuwbare energie", "category": "gesellschaft"},
+    {"german": "die Bildung", "dutch": "het onderwijs / de opleiding", "category": "gesellschaft"},
+    {"german": "die Gleichberechtigung", "dutch": "de gelijkheid / de gelijke rechten", "category": "gesellschaft"},
+    {"german": "die Digitalisierung", "dutch": "de digitalisering", "category": "gesellschaft"},
+    {"german": "die Wirtschaft", "dutch": "de economie", "category": "gesellschaft"},
+    {"german": "die Arbeitslosigkeit", "dutch": "de werkloosheid", "category": "gesellschaft"},
+
+    {"german": "sich informieren", "dutch": "zich informeren", "category": "verben"},
+    {"german": "berichten", "dutch": "berichten / verslag doen", "category": "verben"},
+    {"german": "veröffentlichen", "dutch": "publiceren", "category": "verben"},
+    {"german": "demonstrieren", "dutch": "demonstreren", "category": "verben"},
+    {"german": "diskutieren", "dutch": "discussiëren", "category": "verben"},
+    {"german": "sich engagieren", "dutch": "zich inzetten / zich engageren", "category": "verben"},
+    {"german": "unterstützen", "dutch": "ondersteunen", "category": "verben"},
+    {"german": "protestieren", "dutch": "protesteren", "category": "verben"}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "B1 – Meningen, discussie & argumentatie",
+  "items": [
+    {"german": "die Meinung", "dutch": "de mening", "category": "meinungen"},
+    {"german": "meiner Meinung nach", "dutch": "naar mijn mening", "category": "meinungen"},
+    {"german": "ich finde, dass...", "dutch": "ik vind dat...", "category": "meinungen"},
+    {"german": "ich glaube, dass...", "dutch": "ik geloof dat...", "category": "meinungen"},
+    {"german": "ich bin der Meinung, dass...", "dutch": "ik ben van mening dat...", "category": "meinungen"},
+    {"german": "zustimmen", "dutch": "het eens zijn / instemmen", "category": "meinungen"},
+    {"german": "widersprechen", "dutch": "tegenspreken", "category": "meinungen"},
+    {"german": "einverstanden sein", "dutch": "het eens zijn / akkoord zijn", "category": "meinungen"},
+    {"german": "dagegen sein", "dutch": "ertegen zijn", "category": "meinungen"},
+    {"german": "dafür sein", "dutch": "ervoor zijn", "category": "meinungen"},
+
+    {"german": "der Vorteil", "dutch": "het voordeel", "category": "argumentation"},
+    {"german": "der Nachteil", "dutch": "het nadeel", "category": "argumentation"},
+    {"german": "der Grund", "dutch": "de reden", "category": "argumentation"},
+    {"german": "deshalb / deswegen", "dutch": "daarom", "category": "argumentation"},
+    {"german": "trotzdem", "dutch": "toch / desondanks", "category": "argumentation"},
+    {"german": "obwohl", "dutch": "hoewel / ondanks dat", "category": "argumentation"},
+    {"german": "einerseits ... andererseits", "dutch": "enerzijds ... anderzijds", "category": "argumentation"},
+    {"german": "außerdem", "dutch": "bovendien / daarnaast", "category": "argumentation"},
+    {"german": "dagegen", "dutch": "daarentegen", "category": "argumentation"},
+    {"german": "im Vergleich zu", "dutch": "in vergelijking met", "category": "argumentation"},
+
+    {"german": "kritisieren", "dutch": "bekritiseren", "category": "diskussion"},
+    {"german": "vorschlagen", "dutch": "voorstellen", "category": "diskussion"},
+    {"german": "begründen", "dutch": "onderbouwen / motiveren", "category": "diskussion"},
+    {"german": "erklären", "dutch": "uitleggen / verklaren", "category": "diskussion"},
+    {"german": "überzeugen", "dutch": "overtuigen", "category": "diskussion"},
+    {"german": "bezweifeln", "dutch": "betwijfelen", "category": "diskussion"},
+    {"german": "vermuten", "dutch": "vermoeden", "category": "diskussion"},
+    {"german": "feststellen", "dutch": "vaststellen", "category": "diskussion"},
+    {"german": "behaupten", "dutch": "beweren", "category": "diskussion"},
+    {"german": "sich einigen", "dutch": "het eens worden", "category": "diskussion"},
+    {"german": "der Kompromiss", "dutch": "het compromis", "category": "diskussion"},
+    {"german": "die Lösung", "dutch": "de oplossing", "category": "diskussion"},
+
+    {"german": "wichtig", "dutch": "belangrijk", "category": "bewertung"},
+    {"german": "unwichtig", "dutch": "onbelangrijk", "category": "bewertung"},
+    {"german": "notwendig", "dutch": "noodzakelijk", "category": "bewertung"},
+    {"german": "sinnvoll", "dutch": "zinvol", "category": "bewertung"},
+    {"german": "überflüssig", "dutch": "overbodig", "category": "bewertung"}
+  ]
+}

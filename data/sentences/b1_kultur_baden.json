@@ -1,0 +1,101 @@
+{
+  "title": "B1 – Cultuur, tradities & Baden",
+  "items": [
+    {
+      "german": "In Freiburg gibt es jedes Jahr einen schönen Weihnachtsmarkt.",
+      "dutch": "In Freiburg is er elk jaar een mooie kerstmarkt.",
+      "notes": "es gibt = er is/zijn",
+      "category": "feste"
+    },
+    {
+      "german": "Die Fastnacht in Baden ist eine wichtige Tradition.",
+      "dutch": "De Fastnacht (carnaval) in Baden is een belangrijke traditie.",
+      "notes": "Fastnacht = Badense naam voor carnaval",
+      "category": "feste"
+    },
+    {
+      "german": "Am Kaiserstuhl wird hervorragender Wein angebaut.",
+      "dutch": "Bij de Kaiserstuhl wordt uitstekende wijn verbouwd.",
+      "notes": "anbauen = verbouwen (Passiv), hervorragend = uitstekend",
+      "category": "region"
+    },
+    {
+      "german": "Möchtest du eine Schwarzwälder Kirschtorte probieren?",
+      "dutch": "Wil je een Zwarte Woud-kersenvlaai proberen?",
+      "notes": "probieren = proberen / proeven",
+      "category": "region"
+    },
+    {
+      "german": "Spätzle sind eine typische Spezialität aus Süddeutschland.",
+      "dutch": "Spätzle zijn een typische specialiteit uit Zuid-Duitsland.",
+      "notes": "die Spezialität = de specialiteit",
+      "category": "region"
+    },
+    {
+      "german": "Der Flammkuchen ist dem französischen Elsass und Baden gemeinsam.",
+      "dutch": "De Flammkuchen is gemeenschappelijk voor de Franse Elzas en Baden.",
+      "notes": "gemeinsam = gemeenschappelijk",
+      "category": "region"
+    },
+    {
+      "german": "Ich bin Mitglied in einem Wanderverein geworden.",
+      "dutch": "Ik ben lid geworden van een wandelvereniging.",
+      "notes": "der Verein = de vereniging",
+      "category": "freizeit"
+    },
+    {
+      "german": "In Deutschland sind Vereine sehr wichtig für das soziale Leben.",
+      "dutch": "In Duitsland zijn verenigingen heel belangrijk voor het sociale leven.",
+      "notes": "das soziale Leben = het sociale leven",
+      "category": "freizeit"
+    },
+    {
+      "german": "Heute Abend gehen wir zum Stammtisch in die Kneipe.",
+      "dutch": "Vanavond gaan we naar de stamtafel in de kroeg.",
+      "notes": "der Stammtisch = vaste ontmoeting in een café",
+      "category": "freizeit"
+    },
+    {
+      "german": "Im Sommer gehe ich gern ins Freibad am Schwarzwald.",
+      "dutch": "In de zomer ga ik graag naar het openluchtzwembad bij het Zwarte Woud.",
+      "notes": "das Freibad = het openluchtzwembad",
+      "category": "freizeit"
+    },
+    {
+      "german": "Freiburg hat ein tolles Kulturprogramm mit vielen Konzerten und Ausstellungen.",
+      "dutch": "Freiburg heeft een geweldig cultureel programma met veel concerten en tentoonstellingen.",
+      "notes": "die Ausstellung = de tentoonstelling",
+      "category": "kunst"
+    },
+    {
+      "german": "Wollen wir am Samstag ins Theater gehen?",
+      "dutch": "Willen we zaterdag naar het theater gaan?",
+      "notes": "ins = in das",
+      "category": "kunst"
+    },
+    {
+      "german": "Es gibt eine interessante Ausstellung im Augustinermuseum.",
+      "dutch": "Er is een interessante tentoonstelling in het Augustinermuseum.",
+      "notes": "Augustinermuseum = bekend museum in Freiburg",
+      "category": "kunst"
+    },
+    {
+      "german": "Die Atmosphäre in Freiburg ist sehr gemütlich und entspannt.",
+      "dutch": "De sfeer in Freiburg is heel gezellig en ontspannen.",
+      "notes": "gemütlich = gezellig",
+      "category": "kultur"
+    },
+    {
+      "german": "Im Herbst findet auf dem Kaiserstuhl ein großes Weinfest statt.",
+      "dutch": "In de herfst vindt op de Kaiserstuhl een groot wijnfest plaats.",
+      "notes": "stattfinden = plaatsvinden",
+      "category": "feste"
+    },
+    {
+      "german": "Die Brezel gehört in Baden einfach zum Frühstück dazu.",
+      "dutch": "De pretzel hoort er in Baden gewoon bij het ontbijt bij.",
+      "notes": "dazugehören = erbij horen",
+      "category": "region"
+    }
+  ]
+}

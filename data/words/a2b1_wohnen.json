@@ -1,0 +1,45 @@
+{
+  "title": "A2→B1 – Wonen, huren & verhuizen",
+  "items": [
+    {"german": "die Miete", "dutch": "de huur", "category": "wohnung"},
+    {"german": "der Mietvertrag", "dutch": "het huurcontract", "category": "wohnung"},
+    {"german": "der Vermieter", "dutch": "de verhuurder", "category": "wohnung"},
+    {"german": "der Mieter", "dutch": "de huurder", "category": "wohnung"},
+    {"german": "die Kaution", "dutch": "de borg / de waarborgsom", "category": "wohnung"},
+    {"german": "die Nebenkosten", "dutch": "de bijkomende kosten / de servicekosten", "category": "wohnung"},
+    {"german": "die Warmmiete", "dutch": "de huur inclusief bijkomende kosten", "category": "wohnung"},
+    {"german": "die Kaltmiete", "dutch": "de kale huur", "category": "wohnung"},
+    {"german": "die Wohngemeinschaft (WG)", "dutch": "de studentenwoning / gedeelde woning", "category": "wohnung"},
+    {"german": "das Studentenwohnheim", "dutch": "de studentenflat / het studentenhuis", "category": "wohnung"},
+    {"german": "möbliert", "dutch": "gemeubileerd", "category": "wohnung"},
+    {"german": "unmöbliert", "dutch": "ongemeubileerd", "category": "wohnung"},
+
+    {"german": "die Anzeige", "dutch": "de advertentie", "category": "wohnungssuche"},
+    {"german": "die Besichtigung", "dutch": "de bezichtiging", "category": "wohnungssuche"},
+    {"german": "der Quadratmeter (qm)", "dutch": "de vierkante meter", "category": "wohnungssuche"},
+    {"german": "die Einbauküche", "dutch": "de inbouwkeuken", "category": "wohnungssuche"},
+    {"german": "der Balkon", "dutch": "het balkon", "category": "wohnungssuche"},
+    {"german": "der Keller", "dutch": "de kelder", "category": "wohnungssuche"},
+    {"german": "die Etage / das Stockwerk", "dutch": "de verdieping", "category": "wohnungssuche"},
+    {"german": "das Erdgeschoss", "dutch": "de begane grond", "category": "wohnungssuche"},
+
+    {"german": "umziehen", "dutch": "verhuizen", "category": "umzug"},
+    {"german": "einziehen", "dutch": "intrekken", "category": "umzug"},
+    {"german": "ausziehen", "dutch": "eruit trekken / vertrekken", "category": "umzug"},
+    {"german": "der Umzug", "dutch": "de verhuizing", "category": "umzug"},
+    {"german": "die Kiste / der Karton", "dutch": "de doos", "category": "umzug"},
+    {"german": "das Möbelstück", "dutch": "het meubel", "category": "umzug"},
+    {"german": "die Anmeldung", "dutch": "de inschrijving / de aanmelding", "category": "umzug"},
+    {"german": "sich anmelden", "dutch": "zich aanmelden / zich inschrijven", "category": "umzug"},
+    {"german": "das Einwohnermeldeamt", "dutch": "de burgerlijke stand / het bevolkingsregister", "category": "umzug"},
+    {"german": "die Meldebescheinigung", "dutch": "het bewijs van inschrijving", "category": "umzug"},
+
+    {"german": "der Strom", "dutch": "de elektriciteit / de stroom", "category": "versorgung"},
+    {"german": "das Gas", "dutch": "het gas", "category": "versorgung"},
+    {"german": "die Heizung", "dutch": "de verwarming", "category": "versorgung"},
+    {"german": "das Internet", "dutch": "het internet", "category": "versorgung"},
+    {"german": "der Anschluss", "dutch": "de aansluiting", "category": "versorgung"},
+    {"german": "kündigen", "dutch": "opzeggen", "category": "versorgung"},
+    {"german": "die Kündigungsfrist", "dutch": "de opzegtermijn", "category": "versorgung"}
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "A2 – Dagelijks leven & routines",
+  "items": [
+    {"german": "aufstehen", "dutch": "opstaan", "category": "tagesablauf"},
+    {"german": "sich duschen", "dutch": "douchen", "category": "tagesablauf"},
+    {"german": "sich anziehen", "dutch": "zich aankleden", "category": "tagesablauf"},
+    {"german": "frühstücken", "dutch": "ontbijten", "category": "tagesablauf"},
+    {"german": "zur Arbeit gehen", "dutch": "naar het werk gaan", "category": "tagesablauf"},
+    {"german": "zu Mittag essen", "dutch": "lunchen", "category": "tagesablauf"},
+    {"german": "kochen", "dutch": "koken", "category": "tagesablauf"},
+    {"german": "aufräumen", "dutch": "opruimen", "category": "tagesablauf"},
+    {"german": "einkaufen gehen", "dutch": "boodschappen gaan doen", "category": "tagesablauf"},
+    {"german": "ins Bett gehen", "dutch": "naar bed gaan", "category": "tagesablauf"},
+
+    {"german": "die Zahnbürste", "dutch": "de tandenborstel", "category": "haushalt"},
+    {"german": "das Handtuch", "dutch": "de handdoek", "category": "haushalt"},
+    {"german": "die Seife", "dutch": "de zeep", "category": "haushalt"},
+    {"german": "der Staubsauger", "dutch": "de stofzuiger", "category": "haushalt"},
+    {"german": "die Waschmaschine", "dutch": "de wasmachine", "category": "haushalt"},
+    {"german": "der Kühlschrank", "dutch": "de koelkast", "category": "haushalt"},
+    {"german": "der Herd", "dutch": "het fornuis", "category": "haushalt"},
+    {"german": "der Müll", "dutch": "het afval / de vuilnis", "category": "haushalt"},
+    {"german": "putzen", "dutch": "schoonmaken", "category": "haushalt"},
+    {"german": "waschen", "dutch": "wassen", "category": "haushalt"},
+    {"german": "spülen", "dutch": "afwassen", "category": "haushalt"},
+    {"german": "der Schlüssel", "dutch": "de sleutel", "category": "haushalt"},
+
+    {"german": "glücklich", "dutch": "gelukkig", "category": "gefühle"},
+    {"german": "traurig", "dutch": "verdrietig", "category": "gefühle"},
+    {"german": "wütend", "dutch": "boos / woedend", "category": "gefühle"},
+    {"german": "aufgeregt", "dutch": "opgewonden / zenuwachtig", "category": "gefühle"},
+    {"german": "zufrieden", "dutch": "tevreden", "category": "gefühle"},
+    {"german": "nervös", "dutch": "nerveus", "category": "gefühle"},
+    {"german": "überrascht", "dutch": "verrast", "category": "gefühle"},
+    {"german": "gelangweilt", "dutch": "verveeld", "category": "gefühle"},
+    {"german": "gestresst", "dutch": "gestrest", "category": "gefühle"},
+    {"german": "entspannt", "dutch": "ontspannen", "category": "gefühle"},
+
+    {"german": "die Uhrzeit", "dutch": "de tijd / het tijdstip", "category": "zeit"},
+    {"german": "der Wecker", "dutch": "de wekker", "category": "zeit"},
+    {"german": "die Viertelstunde", "dutch": "het kwartier", "category": "zeit"},
+    {"german": "halb", "dutch": "half", "category": "zeit"},
+    {"german": "Viertel vor", "dutch": "kwart voor", "category": "zeit"},
+    {"german": "Viertel nach", "dutch": "kwart over", "category": "zeit"},
+    {"german": "pünktlich", "dutch": "op tijd / stipt", "category": "zeit"},
+    {"german": "sich verspäten", "dutch": "te laat komen", "category": "zeit"}
+  ]
+}

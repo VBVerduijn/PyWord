@@ -1,0 +1,95 @@
+{
+  "title": "B1 – Bureaucratie, Anmeldung & verzekering",
+  "items": [
+    {
+      "german": "Ich muss mich innerhalb von zwei Wochen nach dem Umzug anmelden.",
+      "dutch": "Ik moet me binnen twee weken na de verhuizing inschrijven.",
+      "notes": "innerhalb von = binnen",
+      "category": "anmeldung"
+    },
+    {
+      "german": "Bitte füllen Sie dieses Formular aus und unterschreiben Sie es.",
+      "dutch": "Vul alstublieft dit formulier in en teken het.",
+      "notes": "ausfüllen = invullen, unterschreiben = ondertekenen",
+      "category": "anmeldung"
+    },
+    {
+      "german": "Ich brauche eine beglaubigte Kopie meiner Geburtsurkunde.",
+      "dutch": "Ik heb een gewaarmerkte kopie van mijn geboorteakte nodig.",
+      "notes": "beglaubigt = gewaarmerkt",
+      "category": "dokumente"
+    },
+    {
+      "german": "Meine Aufenthaltserlaubnis muss verlängert werden.",
+      "dutch": "Mijn verblijfsvergunning moet verlengd worden.",
+      "notes": "verlängern = verlengen (Passiv)",
+      "category": "dokumente"
+    },
+    {
+      "german": "Ich habe einen Termin bei der Ausländerbehörde.",
+      "dutch": "Ik heb een afspraak bij de vreemdelingendienst.",
+      "notes": "die Ausländerbehörde = de vreemdelingendienst",
+      "category": "dokumente"
+    },
+    {
+      "german": "Sie brauchen eine Steuer-ID, wenn Sie in Deutschland arbeiten.",
+      "dutch": "U heeft een belastingnummer nodig als u in Duitsland werkt.",
+      "notes": "die Steuer-ID = het belastingnummer",
+      "category": "dokumente"
+    },
+    {
+      "german": "Als Doktorand bin ich gesetzlich krankenversichert.",
+      "dutch": "Als promovend ben ik wettelijk zorgverzekerd.",
+      "notes": "gesetzlich = wettelijk",
+      "category": "versicherung"
+    },
+    {
+      "german": "Ich möchte mich bei der AOK versichern.",
+      "dutch": "Ik wil me bij de AOK verzekeren.",
+      "notes": "AOK = grote Duitse zorgverzekeraar",
+      "category": "versicherung"
+    },
+    {
+      "german": "Brauche ich auch eine Haftpflichtversicherung?",
+      "dutch": "Heb ik ook een aansprakelijkheidsverzekering nodig?",
+      "notes": "die Haftpflichtversicherung = de WA-verzekering",
+      "category": "versicherung"
+    },
+    {
+      "german": "Wie hoch ist der monatliche Beitrag?",
+      "dutch": "Hoe hoog is de maandelijkse premie?",
+      "notes": "der Beitrag = de premie / bijdrage",
+      "category": "versicherung"
+    },
+    {
+      "german": "Ich möchte ein Girokonto eröffnen.",
+      "dutch": "Ik wil een betaalrekening openen.",
+      "notes": "eröffnen = openen",
+      "category": "finanzen"
+    },
+    {
+      "german": "Ich möchte einen Dauerauftrag für die Miete einrichten.",
+      "dutch": "Ik wil een automatische overboeking voor de huur instellen.",
+      "notes": "einrichten = instellen / opzetten",
+      "category": "finanzen"
+    },
+    {
+      "german": "Kann ich hier auch mit der EC-Karte bezahlen?",
+      "dutch": "Kan ik hier ook met de pinpas betalen?",
+      "notes": "die EC-Karte = de pinpas",
+      "category": "finanzen"
+    },
+    {
+      "german": "Am Ende des Jahres muss ich eine Steuererklärung machen.",
+      "dutch": "Aan het einde van het jaar moet ik belastingaangifte doen.",
+      "notes": "die Steuererklärung = de belastingaangifte",
+      "category": "finanzen"
+    },
+    {
+      "german": "Wo kann ich den Antrag für meine Aufenthaltserlaubnis stellen?",
+      "dutch": "Waar kan ik de aanvraag voor mijn verblijfsvergunning indienen?",
+      "notes": "einen Antrag stellen = een aanvraag indienen",
+      "category": "anmeldung"
+    }
+  ]
+}

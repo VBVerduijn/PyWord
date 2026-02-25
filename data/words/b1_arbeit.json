@@ -1,0 +1,42 @@
+{
+  "title": "B1 – Werk, cultuur & collega's",
+  "items": [
+    {"german": "der Arbeitsvertrag", "dutch": "het arbeidscontract", "category": "vertrag"},
+    {"german": "das Gehalt", "dutch": "het salaris", "category": "vertrag"},
+    {"german": "die Stelle", "dutch": "de baan / de positie", "category": "vertrag"},
+    {"german": "sich bewerben", "dutch": "solliciteren", "category": "vertrag"},
+    {"german": "die Bewerbung", "dutch": "de sollicitatie", "category": "vertrag"},
+    {"german": "der Lebenslauf", "dutch": "het curriculum vitae (cv)", "category": "vertrag"},
+    {"german": "das Vorstellungsgespräch", "dutch": "het sollicitatiegesprek", "category": "vertrag"},
+    {"german": "die Probezeit", "dutch": "de proeftijd", "category": "vertrag"},
+    {"german": "die Teilzeit", "dutch": "deeltijd", "category": "vertrag"},
+    {"german": "die Vollzeit", "dutch": "voltijd", "category": "vertrag"},
+
+    {"german": "die Besprechung / Sitzung", "dutch": "de vergadering", "category": "büro"},
+    {"german": "der Termin", "dutch": "de afspraak", "category": "büro"},
+    {"german": "die Aufgabe", "dutch": "de taak / de opdracht", "category": "büro"},
+    {"german": "die Frist / Deadline", "dutch": "de deadline / de termijn", "category": "büro"},
+    {"german": "das Projekt", "dutch": "het project", "category": "büro"},
+    {"german": "der Bericht", "dutch": "het rapport / het verslag", "category": "büro"},
+    {"german": "die Präsentation", "dutch": "de presentatie", "category": "büro"},
+    {"german": "das Protokoll", "dutch": "de notulen", "category": "büro"},
+
+    {"german": "der Urlaub", "dutch": "de vakantie / het verlof", "category": "arbeitsleben"},
+    {"german": "die Überstunden", "dutch": "de overuren", "category": "arbeitsleben"},
+    {"german": "die Krankmeldung", "dutch": "de ziekmelding", "category": "arbeitsleben"},
+    {"german": "die Arbeitszeit", "dutch": "de werktijd", "category": "arbeitsleben"},
+    {"german": "die Gleitzeit", "dutch": "de glijdende werktijd / flexibele werktijd", "category": "arbeitsleben"},
+    {"german": "die Pause", "dutch": "de pauze", "category": "arbeitsleben"},
+    {"german": "die Mittagspause", "dutch": "de lunchpauze", "category": "arbeitsleben"},
+    {"german": "der Feierabend", "dutch": "het einde van de werkdag", "category": "arbeitsleben"},
+
+    {"german": "die Zusammenarbeit", "dutch": "de samenwerking", "category": "teamarbeit"},
+    {"german": "das Team", "dutch": "het team", "category": "teamarbeit"},
+    {"german": "der Vorgesetzte", "dutch": "de leidinggevende", "category": "teamarbeit"},
+    {"german": "die Abteilung", "dutch": "de afdeling", "category": "teamarbeit"},
+    {"german": "verantwortlich", "dutch": "verantwoordelijk", "category": "teamarbeit"},
+    {"german": "zuständig", "dutch": "bevoegd / verantwoordelijk (voor)", "category": "teamarbeit"},
+    {"german": "erledigen", "dutch": "afhandelen / doen", "category": "teamarbeit"},
+    {"german": "besprechen", "dutch": "bespreken", "category": "teamarbeit"}
+  ]
+}

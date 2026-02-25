@@ -1,0 +1,110 @@
+{
+  "title": "B1 – Nieuws, media & maatschappij",
+  "items": [
+    {
+      "sentence": "Hast du die ___ heute schon gelesen?",
+      "answer": "Nachrichten",
+      "hint": "het nieuws (meervoud in het Duits)",
+      "dutch_translation": "Heb je het nieuws vandaag al gelezen?",
+      "category": "medien"
+    },
+    {
+      "sentence": "In der ___ steht ein interessanter Artikel über den Klimawandel.",
+      "answer": "Zeitung",
+      "hint": "de krant (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "In de krant staat een interessant artikel over de klimaatverandering.",
+      "category": "medien"
+    },
+    {
+      "sentence": "Die ___ ist die bekannteste Nachrichtensendung in Deutschland.",
+      "answer": "Tagesschau",
+      "hint": "de Tagesschau (Duits journaal, vrouwelijk)",
+      "dutch_translation": "De Tagesschau is het bekendste nieuwsprogramma in Duitsland.",
+      "category": "medien"
+    },
+    {
+      "sentence": "Freiburg liegt im ___ Baden-Württemberg.",
+      "answer": "Bundesland",
+      "hint": "de deelstaat (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Freiburg ligt in de deelstaat Baden-Württemberg.",
+      "category": "politik"
+    },
+    {
+      "sentence": "Die ___ hat ein neues Gesetz zum Klimaschutz beschlossen.",
+      "answer": "Regierung",
+      "hint": "de regering (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "De regering heeft een nieuwe wet voor klimaatbescherming goedgekeurd.",
+      "category": "politik"
+    },
+    {
+      "sentence": "Freiburg ist bekannt als eine der grünsten Städte ___.",
+      "answer": "Deutschlands",
+      "hint": "van Duitsland (Genitiv: Deutschlands)",
+      "dutch_translation": "Freiburg staat bekend als een van de groenste steden van Duitsland.",
+      "category": "gesellschaft"
+    },
+    {
+      "sentence": "___ ist ein wichtiges Thema an der Universität.",
+      "answer": "Nachhaltigkeit",
+      "hint": "Duurzaamheid (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Duurzaamheid is een belangrijk thema aan de universiteit.",
+      "category": "gesellschaft"
+    },
+    {
+      "sentence": "___ Energien wie Solar- und Windkraft werden immer wichtiger.",
+      "answer": "Erneuerbare",
+      "hint": "Hernieuwbare (bijvoeglijk naamwoord, meervoud nominatief)",
+      "dutch_translation": "Hernieuwbare energiebronnen zoals zonne- en windenergie worden steeds belangrijker.",
+      "category": "gesellschaft"
+    },
+    {
+      "sentence": "Die ___ verändert die Art, wie wir arbeiten.",
+      "answer": "Digitalisierung",
+      "hint": "de digitalisering (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "De digitalisering verandert de manier waarop we werken.",
+      "category": "gesellschaft"
+    },
+    {
+      "sentence": "Viele junge Menschen ___ sich für den Umweltschutz.",
+      "answer": "engagieren",
+      "hint": "zetten zich in (sich engagieren = zich inzetten)",
+      "dutch_translation": "Veel jonge mensen zetten zich in voor milieubescherming.",
+      "category": "gesellschaft"
+    },
+    {
+      "sentence": "___ einer Studie hat die Arbeitslosigkeit abgenommen.",
+      "answer": "Laut",
+      "hint": "Volgens (+ Dativ/Genitiv)",
+      "dutch_translation": "Volgens een studie is de werkloosheid afgenomen.",
+      "category": "gesellschaft"
+    },
+    {
+      "sentence": "Die ___ ist der Schlüssel zu einer besseren Zukunft.",
+      "answer": "Bildung",
+      "hint": "Onderwijs / Opleiding (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Onderwijs is de sleutel tot een betere toekomst.",
+      "category": "gesellschaft"
+    },
+    {
+      "sentence": "Ich höre jeden Morgen einen ___ auf Deutsch.",
+      "answer": "Podcast",
+      "hint": "de podcast (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik luister elke ochtend naar een podcast in het Duits.",
+      "category": "medien"
+    },
+    {
+      "sentence": "Ich ___ mich täglich über die Wirtschaftslage.",
+      "answer": "informiere",
+      "hint": "informeer (sich informieren, 1e persoon enkelvoud)",
+      "dutch_translation": "Ik informeer me dagelijks over de economische situatie.",
+      "category": "verben"
+    },
+    {
+      "sentence": "Das neue Gesetz wurde im ___ verabschiedet.",
+      "answer": "Bundestag",
+      "hint": "de Bondsdag / het parlement (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "De nieuwe wet is in de Bondsdag aangenomen.",
+      "category": "politik"
+    }
+  ]
+}

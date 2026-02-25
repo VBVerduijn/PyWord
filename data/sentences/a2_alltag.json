@@ -1,0 +1,113 @@
+{
+  "title": "A2 – Dagelijks leven & routines",
+  "items": [
+    {
+      "german": "Ich stehe jeden Morgen um sieben Uhr auf.",
+      "dutch": "Ik sta elke ochtend om zeven uur op.",
+      "notes": "aufstehen = opstaan (scheidbaar werkwoord)",
+      "category": "tagesablauf"
+    },
+    {
+      "german": "Nach dem Duschen ziehe ich mich an.",
+      "dutch": "Na het douchen kleed ik me aan.",
+      "notes": "sich anziehen = zich aankleden",
+      "category": "tagesablauf"
+    },
+    {
+      "german": "Zum Frühstück esse ich meistens Brot mit Käse.",
+      "dutch": "Bij het ontbijt eet ik meestal brood met kaas.",
+      "notes": "meistens = meestal",
+      "category": "tagesablauf"
+    },
+    {
+      "german": "Ich fahre mit dem Fahrrad zur Universität.",
+      "dutch": "Ik ga met de fiets naar de universiteit.",
+      "notes": "mit dem Fahrrad = met de fiets",
+      "category": "tagesablauf"
+    },
+    {
+      "german": "Am Abend koche ich meistens selbst.",
+      "dutch": "In de avond kook ik meestal zelf.",
+      "notes": "selbst = zelf",
+      "category": "tagesablauf"
+    },
+    {
+      "german": "Ich muss die Wäsche noch waschen.",
+      "dutch": "Ik moet de was nog doen.",
+      "notes": "die Wäsche = de was",
+      "category": "haushalt"
+    },
+    {
+      "german": "Kannst du bitte den Müll rausbringen?",
+      "dutch": "Kun je alsjeblieft het afval buiten zetten?",
+      "notes": "rausbringen = naar buiten brengen",
+      "category": "haushalt"
+    },
+    {
+      "german": "Der Kühlschrank ist fast leer, ich muss einkaufen gehen.",
+      "dutch": "De koelkast is bijna leeg, ik moet boodschappen gaan doen.",
+      "notes": "leer = leeg",
+      "category": "haushalt"
+    },
+    {
+      "german": "Hast du den Schlüssel mitgenommen?",
+      "dutch": "Heb je de sleutel meegenomen?",
+      "notes": "mitnehmen = meenemen",
+      "category": "haushalt"
+    },
+    {
+      "german": "Am Samstag putze ich die ganze Wohnung.",
+      "dutch": "Op zaterdag maak ik het hele appartement schoon.",
+      "notes": "putzen = schoonmaken",
+      "category": "haushalt"
+    },
+    {
+      "german": "Ich bin sehr müde, ich gehe früh ins Bett.",
+      "dutch": "Ik ben heel moe, ik ga vroeg naar bed.",
+      "notes": "früh = vroeg",
+      "category": "gefühle"
+    },
+    {
+      "german": "Ich bin heute sehr zufrieden mit meiner Arbeit.",
+      "dutch": "Ik ben vandaag heel tevreden met mijn werk.",
+      "notes": "zufrieden = tevreden",
+      "category": "gefühle"
+    },
+    {
+      "german": "Er ist nervös, weil er morgen eine Prüfung hat.",
+      "dutch": "Hij is nerveus, omdat hij morgen een examen heeft.",
+      "notes": "weil = omdat (bijzin!)",
+      "category": "gefühle"
+    },
+    {
+      "german": "Ich bin überrascht, dass du schon da bist.",
+      "dutch": "Ik ben verrast dat je er al bent.",
+      "notes": "überrascht = verrast",
+      "category": "gefühle"
+    },
+    {
+      "german": "Wie spät ist es? – Es ist halb drei.",
+      "dutch": "Hoe laat is het? – Het is half drie.",
+      "notes": "NB: halb drei in het Duits = half drie (14:30)",
+      "category": "zeit"
+    },
+    {
+      "german": "Mein Wecker klingelt um Viertel vor sieben.",
+      "dutch": "Mijn wekker gaat om kwart voor zeven.",
+      "notes": "klingeln = rinkelen / afgaan",
+      "category": "zeit"
+    },
+    {
+      "german": "Bitte sei pünktlich, der Kurs beginnt um neun.",
+      "dutch": "Wees alsjeblieft op tijd, de cursus begint om negen.",
+      "notes": "pünktlich = op tijd / stipt",
+      "category": "zeit"
+    },
+    {
+      "german": "Tut mir leid, ich habe mich verspätet.",
+      "dutch": "Sorry, ik ben te laat gekomen.",
+      "notes": "sich verspäten = te laat komen",
+      "category": "zeit"
+    }
+  ]
+}

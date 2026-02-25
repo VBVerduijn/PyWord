@@ -1,0 +1,44 @@
+{
+  "title": "A2 – Freiburg & stadsoriëntatie",
+  "items": [
+    {"german": "die Altstadt", "dutch": "de oude binnenstad", "category": "freiburg"},
+    {"german": "das Münster", "dutch": "de kathedraal / het munster", "category": "freiburg"},
+    {"german": "der Marktplatz", "dutch": "het marktplein", "category": "freiburg"},
+    {"german": "die Bächle", "dutch": "de grachten (Freiburgs waterkanalen)", "category": "freiburg"},
+    {"german": "der Schwarzwald", "dutch": "het Zwarte Woud", "category": "freiburg"},
+    {"german": "die Universität", "dutch": "de universiteit", "category": "freiburg"},
+    {"german": "die Straßenbahn", "dutch": "de tram", "category": "freiburg"},
+    {"german": "der Hauptbahnhof", "dutch": "het hoofdstation", "category": "freiburg"},
+    {"german": "die Bibliothek", "dutch": "de bibliotheek", "category": "freiburg"},
+    {"german": "das Rathaus", "dutch": "het stadhuis", "category": "freiburg"},
+
+    {"german": "die Kreuzung", "dutch": "het kruispunt", "category": "orientierung"},
+    {"german": "die Ampel", "dutch": "het stoplicht / het verkeerslicht", "category": "orientierung"},
+    {"german": "die Brücke", "dutch": "de brug", "category": "orientierung"},
+    {"german": "geradeaus", "dutch": "rechtdoor", "category": "orientierung"},
+    {"german": "rechts", "dutch": "rechts", "category": "orientierung"},
+    {"german": "links", "dutch": "links", "category": "orientierung"},
+    {"german": "gegenüber", "dutch": "tegenover", "category": "orientierung"},
+    {"german": "neben", "dutch": "naast", "category": "orientierung"},
+    {"german": "zwischen", "dutch": "tussen", "category": "orientierung"},
+    {"german": "die Haltestelle", "dutch": "de halte", "category": "orientierung"},
+    {"german": "der Stadtplan", "dutch": "de plattegrond", "category": "orientierung"},
+    {"german": "die Fußgängerzone", "dutch": "het voetgangersgebied", "category": "orientierung"},
+
+    {"german": "die Apotheke", "dutch": "de apotheek", "category": "geschäfte"},
+    {"german": "die Bäckerei", "dutch": "de bakker", "category": "geschäfte"},
+    {"german": "die Metzgerei", "dutch": "de slager", "category": "geschäfte"},
+    {"german": "die Buchhandlung", "dutch": "de boekhandel", "category": "geschäfte"},
+    {"german": "das Kaufhaus", "dutch": "het warenhuis", "category": "geschäfte"},
+    {"german": "die Post", "dutch": "het postkantoor", "category": "geschäfte"},
+    {"german": "die Bank", "dutch": "de bank", "category": "geschäfte"},
+    {"german": "die Drogerie", "dutch": "de drogisterij", "category": "geschäfte"},
+
+    {"german": "die Monatskarte", "dutch": "het maandabonnement", "category": "öpnv"},
+    {"german": "der Fahrplan", "dutch": "de dienstregeling", "category": "öpnv"},
+    {"german": "umsteigen", "dutch": "overstappen", "category": "öpnv"},
+    {"german": "die Linie", "dutch": "de lijn", "category": "öpnv"},
+    {"german": "entwerten", "dutch": "afstempelen / valideren", "category": "öpnv"},
+    {"german": "die Verspätung", "dutch": "de vertraging", "category": "öpnv"}
+  ]
+}

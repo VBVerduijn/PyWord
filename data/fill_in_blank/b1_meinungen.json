@@ -1,0 +1,110 @@
+{
+  "title": "B1 – Meningen, discussie & argumentatie",
+  "items": [
+    {
+      "sentence": "___ Meinung nach ist es wichtig, eine Fremdsprache zu lernen.",
+      "answer": "Meiner",
+      "hint": "Naar mijn (meiner Meinung nach = naar mijn mening, Dativ vrouwelijk)",
+      "dutch_translation": "Naar mijn mening is het belangrijk om een vreemde taal te leren.",
+      "category": "meinungen"
+    },
+    {
+      "sentence": "Ich ___, dass das Deutschlandticket eine gute Idee ist.",
+      "answer": "finde",
+      "hint": "vind (ich finde, dass = ik vind dat, bijzin!)",
+      "dutch_translation": "Ik vind dat het Deutschlandticket een goed idee is.",
+      "category": "meinungen"
+    },
+    {
+      "sentence": "Da bin ich anderer ___.",
+      "answer": "Meinung",
+      "hint": "mening (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Daar ben ik het niet mee eens.",
+      "category": "meinungen"
+    },
+    {
+      "sentence": "Damit bin ich ___.",
+      "answer": "einverstanden",
+      "hint": "het eens / akkoord",
+      "dutch_translation": "Daar ben ik het mee eens.",
+      "category": "meinungen"
+    },
+    {
+      "sentence": "___ ist das Studium günstig, ___ sind die Lebenskosten hoch.",
+      "answer": "Einerseits ... andererseits",
+      "hint": "Enerzijds ... anderzijds",
+      "dutch_translation": "Enerzijds is studeren goedkoop, anderzijds zijn de kosten van levensonderhoud hoog.",
+      "category": "argumentation"
+    },
+    {
+      "sentence": "___ es schwierig ist, möchte ich trotzdem Deutsch lernen.",
+      "answer": "Obwohl",
+      "hint": "Hoewel (voegwoord + bijzin!)",
+      "dutch_translation": "Hoewel het moeilijk is, wil ik toch Duits leren.",
+      "category": "argumentation"
+    },
+    {
+      "sentence": "Ein ___ von Freiburg ist die Nähe zum Schwarzwald.",
+      "answer": "Vorteil",
+      "hint": "het voordeel (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Een voordeel van Freiburg is de nabijheid tot het Zwarte Woud.",
+      "category": "argumentation"
+    },
+    {
+      "sentence": "___ hat Freiburg eine sehr gute Universität.",
+      "answer": "Außerdem",
+      "hint": "Bovendien / Daarnaast",
+      "dutch_translation": "Bovendien heeft Freiburg een heel goede universiteit.",
+      "category": "argumentation"
+    },
+    {
+      "sentence": "___ habe ich mich entschieden, nach Deutschland zu ziehen.",
+      "answer": "Deshalb",
+      "hint": "Daarom",
+      "dutch_translation": "Daarom heb ik besloten naar Duitsland te verhuizen.",
+      "category": "argumentation"
+    },
+    {
+      "sentence": "Ich ___ vor, dass wir das Problem gemeinsam lösen.",
+      "answer": "schlage",
+      "hint": "stel voor (vorschlagen, scheidbaar, 1e persoon)",
+      "dutch_translation": "Ik stel voor dat we het probleem samen oplossen.",
+      "category": "diskussion"
+    },
+    {
+      "sentence": "Ich ___, dass das die beste Lösung ist.",
+      "answer": "bezweifle",
+      "hint": "betwijfel (bezweifeln, 1e persoon)",
+      "dutch_translation": "Ik betwijfel of dat de beste oplossing is.",
+      "category": "diskussion"
+    },
+    {
+      "sentence": "Können wir einen ___ finden?",
+      "answer": "Kompromiss",
+      "hint": "het compromis (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Kunnen we een compromis vinden?",
+      "category": "diskussion"
+    },
+    {
+      "sentence": "Ich bin davon ___, dass erneuerbare Energien wichtig sind.",
+      "answer": "überzeugt",
+      "hint": "overtuigd (Partizip II van überzeugen)",
+      "dutch_translation": "Ik ben ervan overtuigd dat hernieuwbare energie belangrijk is.",
+      "category": "diskussion"
+    },
+    {
+      "sentence": "Ich halte das für ___, weil es Zeit spart.",
+      "answer": "sinnvoll",
+      "hint": "zinvol",
+      "dutch_translation": "Ik vind dat zinvol, omdat het tijd bespaart.",
+      "category": "bewertung"
+    },
+    {
+      "sentence": "Im ___ zu den Niederlanden ist das Essen in Deutschland günstiger.",
+      "answer": "Vergleich",
+      "hint": "vergelijking (im Vergleich zu = in vergelijking met)",
+      "dutch_translation": "In vergelijking met Nederland is het eten in Duitsland goedkoper.",
+      "category": "bewertung"
+    }
+  ]
+}

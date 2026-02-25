@@ -1,0 +1,95 @@
+{
+  "title": "B1 – Nieuws, media & maatschappij",
+  "items": [
+    {
+      "german": "Hast du die Nachrichten heute schon gelesen?",
+      "dutch": "Heb je het nieuws vandaag al gelezen?",
+      "notes": "die Nachrichten = het nieuws",
+      "category": "medien"
+    },
+    {
+      "german": "In der Zeitung steht ein interessanter Artikel über den Klimawandel.",
+      "dutch": "In de krant staat een interessant artikel over de klimaatverandering.",
+      "notes": "stehen = staan (in krant/tekst)",
+      "category": "medien"
+    },
+    {
+      "german": "Ich höre jeden Morgen einen Podcast auf Deutsch.",
+      "dutch": "Ik luister elke ochtend naar een podcast in het Duits.",
+      "notes": "auf Deutsch = in het Duits",
+      "category": "medien"
+    },
+    {
+      "german": "Die Tagesschau ist die bekannteste Nachrichtensendung in Deutschland.",
+      "dutch": "De Tagesschau is het bekendste nieuwsprogramma in Duitsland.",
+      "notes": "bekannteste = bekendste (Superlativ)",
+      "category": "medien"
+    },
+    {
+      "german": "Nächstes Jahr sind Bundestagswahlen in Deutschland.",
+      "dutch": "Volgend jaar zijn er parlementsverkiezingen in Duitsland.",
+      "notes": "Bundestagswahl = parlementsverkiezing",
+      "category": "politik"
+    },
+    {
+      "german": "Freiburg liegt im Bundesland Baden-Württemberg.",
+      "dutch": "Freiburg ligt in de deelstaat Baden-Württemberg.",
+      "notes": "das Bundesland = de deelstaat",
+      "category": "politik"
+    },
+    {
+      "german": "Die Regierung hat ein neues Gesetz zum Klimaschutz beschlossen.",
+      "dutch": "De regering heeft een nieuwe wet voor klimaatbescherming goedgekeurd.",
+      "notes": "beschließen = goedkeuren / besluiten",
+      "category": "politik"
+    },
+    {
+      "german": "Freiburg ist bekannt als eine der grünsten Städte Deutschlands.",
+      "dutch": "Freiburg staat bekend als een van de groenste steden van Duitsland.",
+      "notes": "eine der grünsten = een van de groenste (Genitiv Plural)",
+      "category": "gesellschaft"
+    },
+    {
+      "german": "Nachhaltigkeit ist ein wichtiges Thema an der Universität.",
+      "dutch": "Duurzaamheid is een belangrijk thema aan de universiteit.",
+      "notes": "die Nachhaltigkeit = de duurzaamheid",
+      "category": "gesellschaft"
+    },
+    {
+      "german": "Erneuerbare Energien wie Solar- und Windkraft werden immer wichtiger.",
+      "dutch": "Hernieuwbare energiebronnen zoals zonne- en windenergie worden steeds belangrijker.",
+      "notes": "immer + comparatief = steeds + comparatief",
+      "category": "gesellschaft"
+    },
+    {
+      "german": "Die Digitalisierung verändert die Art, wie wir arbeiten.",
+      "dutch": "De digitalisering verandert de manier waarop we werken.",
+      "notes": "verändern = veranderen",
+      "category": "gesellschaft"
+    },
+    {
+      "german": "Viele junge Menschen engagieren sich für den Umweltschutz.",
+      "dutch": "Veel jonge mensen zetten zich in voor milieubescherming.",
+      "notes": "sich engagieren für = zich inzetten voor",
+      "category": "gesellschaft"
+    },
+    {
+      "german": "Ich informiere mich täglich über die Wirtschaftslage.",
+      "dutch": "Ik informeer me dagelijks over de economische situatie.",
+      "notes": "die Wirtschaftslage = de economische situatie",
+      "category": "gesellschaft"
+    },
+    {
+      "german": "Laut einer Studie hat die Arbeitslosigkeit in Deutschland abgenommen.",
+      "dutch": "Volgens een studie is de werkloosheid in Duitsland afgenomen.",
+      "notes": "laut + Dativ/Genitiv = volgens",
+      "category": "gesellschaft"
+    },
+    {
+      "german": "Bildung ist der Schlüssel zu einer besseren Zukunft.",
+      "dutch": "Onderwijs is de sleutel tot een betere toekomst.",
+      "notes": "die Bildung = het onderwijs, der Schlüssel = de sleutel",
+      "category": "gesellschaft"
+    }
+  ]
+}

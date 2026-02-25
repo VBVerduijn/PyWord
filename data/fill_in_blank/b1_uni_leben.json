@@ -1,0 +1,110 @@
+{
+  "title": "B1 – Universiteit & academisch leven",
+  "items": [
+    {
+      "sentence": "Ich ___ an der Albert-Ludwigs-Universität Freiburg.",
+      "answer": "promoviere",
+      "hint": "promoveren (1e persoon enkelvoud)",
+      "dutch_translation": "Ik promoveer aan de Albert-Ludwigs-Universiteit Freiburg.",
+      "category": "studium"
+    },
+    {
+      "sentence": "Die ___ findet dienstags im Hörsaal 1 statt.",
+      "answer": "Vorlesung",
+      "hint": "het hoorcollege (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Het hoorcollege vindt dinsdag in collegezaal 1 plaats.",
+      "category": "studium"
+    },
+    {
+      "sentence": "Mein ___ ist Professor für supramolekulare Chemie.",
+      "answer": "Betreuer",
+      "hint": "de begeleider (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Mijn begeleider is professor in de supramoleculaire chemie.",
+      "category": "studium"
+    },
+    {
+      "sentence": "Ich muss mich noch für die ___ anmelden.",
+      "answer": "Prüfung",
+      "hint": "het examen (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik moet me nog inschrijven voor het examen.",
+      "category": "studium"
+    },
+    {
+      "sentence": "Ich esse mittags immer in der ___.",
+      "answer": "Mensa",
+      "hint": "de mensa / de kantine (vrouwelijk)",
+      "dutch_translation": "Ik eet halverwege de dag altijd in de mensa.",
+      "category": "campus"
+    },
+    {
+      "sentence": "Ich muss mein Buch in der ___ abholen.",
+      "answer": "Fachbibliothek",
+      "hint": "de vakbibliotheek (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik moet mijn boek in de vakbibliotheek ophalen.",
+      "category": "campus"
+    },
+    {
+      "sentence": "Ich brauche meinen ___ für die Mensa.",
+      "answer": "Studierendenausweis",
+      "hint": "de studentenkaart (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Ik heb mijn studentenkaart nodig voor de mensa.",
+      "category": "campus"
+    },
+    {
+      "sentence": "Unsere ___ trifft sich jeden Montag zur Besprechung.",
+      "answer": "Arbeitsgruppe",
+      "hint": "de onderzoeksgroep (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Onze onderzoeksgroep komt elke maandag samen voor een vergadering.",
+      "category": "forschung"
+    },
+    {
+      "sentence": "Ich habe meine Ergebnisse auf der ___ vorgestellt.",
+      "answer": "Konferenz",
+      "hint": "de conferentie / het congres (vrouwelijk)",
+      "dutch_translation": "Ik heb mijn resultaten op de conferentie gepresenteerd.",
+      "category": "forschung"
+    },
+    {
+      "sentence": "Wir haben eine neue ___ in einer Fachzeitschrift.",
+      "answer": "Veröffentlichung",
+      "hint": "de publicatie (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "We hebben een nieuwe publicatie in een vaktijdschrift.",
+      "category": "forschung"
+    },
+    {
+      "sentence": "Nächste Woche halte ich einen ___ über meine Dissertation.",
+      "answer": "Vortrag",
+      "hint": "de presentatie / de lezing (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Volgende week geef ik een presentatie over mijn dissertatie.",
+      "category": "forschung"
+    },
+    {
+      "sentence": "Ich bewerbe mich um ein ___ der DFG.",
+      "answer": "Stipendium",
+      "hint": "de beurs (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Ik solliciteer naar een beurs van de DFG.",
+      "category": "forschung"
+    },
+    {
+      "sentence": "Die ___ beginnen Mitte Februar.",
+      "answer": "Semesterferien",
+      "hint": "de semestervakantie (meervoud)",
+      "dutch_translation": "De semestervakantie begint half februari.",
+      "category": "campus"
+    },
+    {
+      "sentence": "Im ___ arbeiten wir an neuen Synthesen.",
+      "answer": "Labor",
+      "hint": "het laboratorium / het lab (onzijdig)",
+      "dutch_translation": "In het lab werken we aan nieuwe syntheses.",
+      "category": "campus"
+    },
+    {
+      "sentence": "Er ist ___ am Lehrstuhl für Organische Chemie.",
+      "answer": "Doktorand",
+      "hint": "de promovendus (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Hij is promovendus aan de leerstoel voor Organische Chemie.",
+      "category": "studium"
+    }
+  ]
+}

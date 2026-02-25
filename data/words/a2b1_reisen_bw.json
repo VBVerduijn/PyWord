@@ -1,0 +1,46 @@
+{
+  "title": "A2→B1 – Reizen & vervoer in Baden-Württemberg",
+  "items": [
+    {"german": "die Regionalbahn (RB)", "dutch": "de stoptrein", "category": "züge"},
+    {"german": "der Regionalexpress (RE)", "dutch": "de sneltrein (regionaal)", "category": "züge"},
+    {"german": "der ICE", "dutch": "de hogesnelheidstrein", "category": "züge"},
+    {"german": "das Gleis", "dutch": "het spoor / het perron", "category": "züge"},
+    {"german": "der Anschluss", "dutch": "de aansluiting / de overstap", "category": "züge"},
+    {"german": "die Durchsage", "dutch": "de omroep / de aankondiging", "category": "züge"},
+    {"german": "die Ermäßigung", "dutch": "de korting", "category": "züge"},
+    {"german": "die BahnCard", "dutch": "de BahnCard (kortingskaart van DB)", "category": "züge"},
+    {"german": "das Deutschlandticket", "dutch": "het Deutschlandticket (49-euro kaart)", "category": "züge"},
+
+    {"german": "der Flughafen", "dutch": "de luchthaven", "category": "flughafen"},
+    {"german": "die Abflughalle", "dutch": "de vertrekhal", "category": "flughafen"},
+    {"german": "die Ankunft", "dutch": "de aankomst", "category": "flughafen"},
+    {"german": "der Abflug", "dutch": "het vertrek", "category": "flughafen"},
+    {"german": "das Gepäck", "dutch": "de bagage", "category": "flughafen"},
+    {"german": "der Reisepass", "dutch": "het paspoort", "category": "flughafen"},
+    {"german": "die Bordkarte", "dutch": "de instapkaart", "category": "flughafen"},
+
+    {"german": "die Autobahn", "dutch": "de snelweg", "category": "auto"},
+    {"german": "der Führerschein", "dutch": "het rijbewijs", "category": "auto"},
+    {"german": "tanken", "dutch": "tanken", "category": "auto"},
+    {"german": "die Tankstelle", "dutch": "het tankstation", "category": "auto"},
+    {"german": "der Stau", "dutch": "de file", "category": "auto"},
+    {"german": "die Umleitung", "dutch": "de omleiding", "category": "auto"},
+    {"german": "parken", "dutch": "parkeren", "category": "auto"},
+    {"german": "der Parkplatz", "dutch": "de parkeerplaats", "category": "auto"},
+
+    {"german": "die Unterkunft", "dutch": "de accommodatie", "category": "unterkunft"},
+    {"german": "die Jugendherberge", "dutch": "de jeugdherberg", "category": "unterkunft"},
+    {"german": "die Pension", "dutch": "het pension", "category": "unterkunft"},
+    {"german": "das Einzelzimmer", "dutch": "de eenpersoonskamer", "category": "unterkunft"},
+    {"german": "das Doppelzimmer", "dutch": "de tweepersoonskamer", "category": "unterkunft"},
+    {"german": "buchen", "dutch": "boeken / reserveren", "category": "unterkunft"},
+    {"german": "stornieren", "dutch": "annuleren", "category": "unterkunft"},
+
+    {"german": "der Wanderweg", "dutch": "het wandelpad", "category": "schwarzwald"},
+    {"german": "der Aussichtspunkt", "dutch": "het uitzichtpunt", "category": "schwarzwald"},
+    {"german": "der See", "dutch": "het meer", "category": "schwarzwald"},
+    {"german": "der Titisee", "dutch": "de Titisee (meer bij Freiburg)", "category": "schwarzwald"},
+    {"german": "wandern", "dutch": "wandelen / hiken", "category": "schwarzwald"},
+    {"german": "die Seilbahn", "dutch": "de kabelbaan", "category": "schwarzwald"}
+  ]
+}

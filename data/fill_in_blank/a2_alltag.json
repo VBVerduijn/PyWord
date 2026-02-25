@@ -1,0 +1,110 @@
+{
+  "title": "A2 – Dagelijks leven & routines",
+  "items": [
+    {
+      "sentence": "Ich ___ jeden Morgen um sieben Uhr ___.",
+      "answer": "stehe ... auf",
+      "hint": "opstaan (scheidbaar werkwoord, 1e persoon enkelvoud)",
+      "dutch_translation": "Ik sta elke ochtend om zeven uur op.",
+      "category": "tagesablauf"
+    },
+    {
+      "sentence": "Nach dem Aufstehen ___ ich mich.",
+      "answer": "dusche",
+      "hint": "douchen (1e persoon enkelvoud, reflexief)",
+      "dutch_translation": "Na het opstaan douche ik.",
+      "category": "tagesablauf"
+    },
+    {
+      "sentence": "Zum Frühstück esse ich ___ Brot mit Käse.",
+      "answer": "meistens",
+      "hint": "meestal",
+      "dutch_translation": "Bij het ontbijt eet ik meestal brood met kaas.",
+      "category": "tagesablauf"
+    },
+    {
+      "sentence": "Am Abend ___ ich meistens selbst.",
+      "answer": "koche",
+      "hint": "koken (1e persoon enkelvoud)",
+      "dutch_translation": "In de avond kook ik meestal zelf.",
+      "category": "tagesablauf"
+    },
+    {
+      "sentence": "Ich muss die Wohnung noch ___.",
+      "answer": "putzen",
+      "hint": "schoonmaken (infinitief na modaal werkwoord)",
+      "dutch_translation": "Ik moet de woning nog schoonmaken.",
+      "category": "haushalt"
+    },
+    {
+      "sentence": "Kannst du bitte den Müll ___?",
+      "answer": "rausbringen",
+      "hint": "buiten zetten / naar buiten brengen",
+      "dutch_translation": "Kun je alsjeblieft het afval buiten zetten?",
+      "category": "haushalt"
+    },
+    {
+      "sentence": "Der ___ ist fast leer, ich muss einkaufen.",
+      "answer": "Kühlschrank",
+      "hint": "de koelkast (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "De koelkast is bijna leeg, ik moet boodschappen doen.",
+      "category": "haushalt"
+    },
+    {
+      "sentence": "Hast du den ___ mitgenommen?",
+      "answer": "Schlüssel",
+      "hint": "de sleutel (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Heb je de sleutel meegenomen?",
+      "category": "haushalt"
+    },
+    {
+      "sentence": "Er ist ___, weil er morgen eine Prüfung hat.",
+      "answer": "nervös",
+      "hint": "nerveus",
+      "dutch_translation": "Hij is nerveus, omdat hij morgen een examen heeft.",
+      "category": "gefühle"
+    },
+    {
+      "sentence": "Ich bin heute sehr ___ mit meiner Arbeit.",
+      "answer": "zufrieden",
+      "hint": "tevreden",
+      "dutch_translation": "Ik ben vandaag heel tevreden met mijn werk.",
+      "category": "gefühle"
+    },
+    {
+      "sentence": "Sie war ___, als sie das Geschenk sah.",
+      "answer": "überrascht",
+      "hint": "verrast",
+      "dutch_translation": "Ze was verrast toen ze het cadeau zag.",
+      "category": "gefühle"
+    },
+    {
+      "sentence": "Nach der Arbeit bin ich immer sehr ___.",
+      "answer": "müde",
+      "hint": "moe",
+      "dutch_translation": "Na het werk ben ik altijd heel moe.",
+      "category": "gefühle"
+    },
+    {
+      "sentence": "Es ist ___ drei. (14:30)",
+      "answer": "halb",
+      "hint": "half (let op: halb drie = 14:30 in het Duits)",
+      "dutch_translation": "Het is half drie.",
+      "category": "zeit"
+    },
+    {
+      "sentence": "Mein ___ klingelt um Viertel vor sieben.",
+      "answer": "Wecker",
+      "hint": "de wekker (mannelijk zelfstandig naamwoord)",
+      "dutch_translation": "Mijn wekker gaat om kwart voor zeven.",
+      "category": "zeit"
+    },
+    {
+      "sentence": "Bitte sei ___, der Kurs beginnt um neun.",
+      "answer": "pünktlich",
+      "hint": "op tijd / stipt",
+      "dutch_translation": "Wees alsjeblieft op tijd, de cursus begint om negen uur.",
+      "category": "zeit"
+    }
+  ]
+}

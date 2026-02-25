@@ -1,0 +1,110 @@
+{
+  "title": "A2 – Freiburg & stadsoriëntatie",
+  "items": [
+    {
+      "sentence": "Das Freiburger ___ ist das Wahrzeichen der Stadt.",
+      "answer": "Münster",
+      "hint": "de kathedraal / het munster (onzijdig zelfstandig naamwoord)",
+      "dutch_translation": "Het Freiburger Münster is het symbool van de stad.",
+      "category": "freiburg"
+    },
+    {
+      "sentence": "Freiburg liegt am Rand des ___.",
+      "answer": "Schwarzwalds",
+      "hint": "het Zwarte Woud (Genitiv mannelijk: -s)",
+      "dutch_translation": "Freiburg ligt aan de rand van het Zwarte Woud.",
+      "category": "freiburg"
+    },
+    {
+      "sentence": "Die ___ in der Altstadt sind typisch für Freiburg.",
+      "answer": "Bächle",
+      "hint": "kleine waterkanalen (typisch Freiburg!)",
+      "dutch_translation": "De Bächle in de oude binnenstad zijn typisch voor Freiburg.",
+      "category": "freiburg"
+    },
+    {
+      "sentence": "Entschuldigung, wo ist die nächste ___?",
+      "answer": "Haltestelle",
+      "hint": "de halte (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Pardon, waar is de dichtstbijzijnde halte?",
+      "category": "orientierung"
+    },
+    {
+      "sentence": "Gehen Sie ___ und dann an der Kreuzung rechts.",
+      "answer": "geradeaus",
+      "hint": "rechtdoor",
+      "dutch_translation": "Ga rechtdoor en dan bij het kruispunt rechtsaf.",
+      "category": "orientierung"
+    },
+    {
+      "sentence": "Die Apotheke ist ___ der Bäckerei.",
+      "answer": "gegenüber",
+      "hint": "tegenover (+ Dativ)",
+      "dutch_translation": "De apotheek is tegenover de bakker.",
+      "category": "orientierung"
+    },
+    {
+      "sentence": "Die Bibliothek ist ___ dem Rathaus und der Post.",
+      "answer": "zwischen",
+      "hint": "tussen (+ Dativ bij locatie)",
+      "dutch_translation": "De bibliotheek is tussen het stadhuis en het postkantoor.",
+      "category": "orientierung"
+    },
+    {
+      "sentence": "Welche ___ fährt zum Hauptbahnhof?",
+      "answer": "Straßenbahn",
+      "hint": "de tram (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "Welke tram gaat naar het hoofdstation?",
+      "category": "öpnv"
+    },
+    {
+      "sentence": "Ich brauche eine ___ für die Straßenbahn.",
+      "answer": "Monatskarte",
+      "hint": "het maandabonnement",
+      "dutch_translation": "Ik heb een maandabonnement nodig voor de tram.",
+      "category": "öpnv"
+    },
+    {
+      "sentence": "Sie müssen an der nächsten Haltestelle ___.",
+      "answer": "umsteigen",
+      "hint": "overstappen (infinitief)",
+      "dutch_translation": "U moet bij de volgende halte overstappen.",
+      "category": "öpnv"
+    },
+    {
+      "sentence": "Der Zug hat zehn Minuten ___.",
+      "answer": "Verspätung",
+      "hint": "de vertraging (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "De trein heeft tien minuten vertraging.",
+      "category": "öpnv"
+    },
+    {
+      "sentence": "Gibt es hier in der ___ eine Drogerie?",
+      "answer": "Nähe",
+      "hint": "de buurt / de nabijheid",
+      "dutch_translation": "Is er hier in de buurt een drogisterij?",
+      "category": "geschäfte"
+    },
+    {
+      "sentence": "Die ___ ist die beste Stelle, um frisches Brot zu kaufen.",
+      "answer": "Bäckerei",
+      "hint": "de bakker (vrouwelijk zelfstandig naamwoord)",
+      "dutch_translation": "De bakker is de beste plek om vers brood te kopen.",
+      "category": "geschäfte"
+    },
+    {
+      "sentence": "Ich schaue auf den ___, um zu sehen, wo ich bin.",
+      "answer": "Stadtplan",
+      "hint": "de plattegrond / de stadskaart (mannelijk)",
+      "dutch_translation": "Ik kijk op de plattegrond om te zien waar ik ben.",
+      "category": "orientierung"
+    },
+    {
+      "sentence": "Die ___ zeigt Rot, wir müssen warten.",
+      "answer": "Ampel",
+      "hint": "het stoplicht / het verkeerslicht (vrouwelijk!)",
+      "dutch_translation": "Het stoplicht staat op rood, we moeten wachten.",
+      "category": "orientierung"
+    }
+  ]
+}
